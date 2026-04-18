@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vcure Media — Elite Social Media Agency for Doctors & Professionals</title>
+<meta name="description" content="Vcure Media is an elite social media agency helping busy doctors, teachers and professionals build a powerful online presence. Posts, Reels, Illustrations, Amazon A+ Content, Thumbnails, Websites, Content Writing.">
+<meta name="keywords" content="social media agency, doctor social media, medical branding, Instagram management, reels editing, graphic design, illustration, Amazon A+ content, thumbnails, content writing, Vcure Media">
+<meta property="og:title" content="Vcure Media — Elite Social Media Agency">
+<meta property="og:description" content="We handle your digital presence so you can focus on your patients.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://vcure.media">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+  --night:#02040a;--dark:#060b14;--deep:#0a1020;
+  --panel:rgba(13,22,40,0.72);--card:rgba(255,255,255,0.025);
+  --cyan:#00d4ff;--cyan2:#00a8cc;--teal:#00ffcc;--teal2:#00c9a0;
+  --cobalt:#4f7fff;--gold:#ffd166;--gold2:#f0a500;
+  --white:#f0f6ff;--muted:#4a6b8a;--faint:#1a2a40;
+  --border:rgba(0,212,255,0.1);--border2:rgba(0,212,255,0.22);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--night);color:var(--white);font-family:'Outfit',sans-serif;overflow-x:hidden;cursor:none;}
+::selection{background:rgba(0,212,255,0.18);}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-track{background:var(--night);}
+::-webkit-scrollbar-thumb{background:var(--cyan2);}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9997;opacity:.4;}
+
+/* CURSOR */
+#cur{position:fixed;z-index:99999;pointer-events:none;width:10px;height:10px;background:var(--cyan);border-radius:50%;transform:translate(-50%,-50%);mix-blend-mode:screen;box-shadow:0 0 14px var(--cyan),0 0 35px rgba(0,212,255,0.4);transition:width .25s,height .25s,background .25s;}
+#cur-trail{position:fixed;z-index:99998;pointer-events:none;width:38px;height:38px;border:1.5px solid rgba(0,212,255,0.4);border-radius:50%;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s;}
+#cur-aura{position:fixed;z-index:99997;pointer-events:none;width:120px;height:120px;background:radial-gradient(circle,rgba(0,212,255,0.05),transparent 70%);border-radius:50%;transform:translate(-50%,-50%);}
+#prog{position:fixed;top:0;left:0;right:0;height:2px;z-index:9999;}
+#prog-bar{height:100%;width:0%;background:linear-gradient(90deg,var(--cyan),var(--teal));box-shadow:0 0 8px var(--cyan);}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.03) 1px,transparent 1px);background-size:65px 65px;mask-image:radial-gradient(ellipse 90% 70% at 50% 50%,black,transparent);pointer-events:none;animation:gridD 25s linear infinite;}
+@keyframes gridD{from{background-position:0 0;}to{background-position:65px 65px;}}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;transition:all .4s;}
+nav.scrolled{background:rgba(2,4,10,0.92);backdrop-filter:blur(28px);border-bottom:1px solid var(--border);padding:12px 5%;box-shadow:0 4px 50px rgba(0,0,0,0.5);}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-mark{width:46px;height:46px;flex-shrink:0;}
+.logo-mark svg{width:100%;height:100%;filter:drop-shadow(0 0 10px rgba(0,212,255,0.7)) drop-shadow(0 0 28px rgba(0,212,255,0.35));animation:lgP 3.5s ease-in-out infinite;}
+@keyframes lgP{0%,100%{filter:drop-shadow(0 0 8px rgba(0,212,255,0.6)) drop-shadow(0 0 24px rgba(0,212,255,0.3));}50%{filter:drop-shadow(0 0 20px rgba(0,212,255,1)) drop-shadow(0 0 55px rgba(0,212,255,0.6)) drop-shadow(0 0 90px rgba(0,255,204,0.25));}}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-name{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:2px;}
+.logo-name span{color:var(--cyan);text-shadow:0 0 14px rgba(0,212,255,0.8);}
+.logo-sub{font-size:8.5px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-top:1px;}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none;}
+.nav-links a{font-size:12px;font-weight:500;letter-spacing:.5px;color:var(--muted);text-decoration:none;position:relative;transition:color .3s;padding:2px 0;}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.16,1,.3,1);}
+.nav-links a:hover{color:var(--white);}
+.nav-links a:hover::after{transform:scaleX(1);}
+.nav-cta{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--border2);color:var(--cyan);padding:9px 20px;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.5px;text-decoration:none;font-family:'Outfit',sans-serif;position:relative;overflow:hidden;transition:all .35s;}
+.nav-cta::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,212,255,0.14),rgba(0,255,204,0.07));transform:translateX(-100%);transition:transform .35s cubic-bezier(.16,1,.3,1);}
+.nav-cta:hover::before{transform:translateX(0);}
+.nav-cta:hover{border-color:var(--cyan);color:var(--white);box-shadow:0 0 25px rgba(0,212,255,0.3);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--white);transition:all .3s;}
+.mob-nav{position:fixed;inset:0;background:rgba(2,4,10,0.98);backdrop-filter:blur(20px);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transform:translateX(100%);transition:transform .4s cubic-bezier(.16,1,.3,1);}
+.mob-nav.open{transform:translateX(0);}
+.mob-nav a{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;color:var(--white);text-decoration:none;transition:color .2s;}
+.mob-nav a:hover{color:var(--cyan);}
+.mob-close{position:absolute;top:22px;right:22px;background:none;border:none;color:var(--white);font-size:22px;cursor:pointer;}
+
+/* HERO */
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:140px 5% 100px;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 100% 80% at 50% -5%,rgba(0,212,255,0.08),transparent 55%),radial-gradient(ellipse 60% 50% at 90% 80%,rgba(0,255,204,0.06),transparent 50%),radial-gradient(ellipse 40% 40% at 5% 70%,rgba(79,127,255,0.06),transparent 50%),var(--night);}
+.rings{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:780px;height:780px;pointer-events:none;}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(0,212,255,0.065);animation:rr 28s linear infinite;}
+.ring:nth-child(2){inset:75px;border-color:rgba(0,255,204,0.055);animation-duration:20s;animation-direction:reverse;}
+.ring:nth-child(3){inset:150px;border-color:rgba(79,127,255,0.05);animation-duration:36s;}
+@keyframes rr{from{transform:rotateX(75deg) rotateZ(0);}to{transform:rotateX(75deg) rotateZ(360deg);}}
+.orb{position:absolute;border-radius:50%;filter:blur(75px);pointer-events:none;animation:orbF ease-in-out infinite;}
+.o1{width:540px;height:540px;top:-180px;right:-120px;background:radial-gradient(circle,rgba(0,212,255,0.1),transparent 65%);animation-duration:13s;}
+.o2{width:390px;height:390px;bottom:-60px;left:-90px;background:radial-gradient(circle,rgba(0,255,204,0.08),transparent 65%);animation-duration:10s;animation-delay:-4s;}
+.o3{width:270px;height:270px;top:35%;left:8%;background:radial-gradient(circle,rgba(79,127,255,0.08),transparent 65%);animation-duration:16s;animation-delay:-8s;}
+.o4{width:200px;height:200px;bottom:25%;right:12%;background:radial-gradient(circle,rgba(255,209,102,0.055),transparent 65%);animation-duration:12s;animation-delay:-2s;}
+@keyframes orbF{0%,100%{transform:translate(0,0);}25%{transform:translate(28px,-38px);}50%{transform:translate(-22px,22px);}75%{transform:translate(32px,28px);}}
+#pts{position:absolute;inset:0;pointer-events:none;}
+.pt{position:absolute;width:2px;height:2px;border-radius:50%;opacity:0;animation:ptR linear infinite;}
+@keyframes ptR{0%{transform:translateY(100vh) scale(0);opacity:0;}5%{opacity:.8;}95%{opacity:.4;}100%{transform:translateY(-80px) scale(1.5);opacity:0;}}
+.hero-in{position:relative;z-index:2;text-align:center;max-width:980px;margin:0 auto;}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(0,212,255,0.2);border-radius:2px;padding:7px 18px;font-size:10.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--cyan);margin-bottom:32px;background:rgba(0,212,255,0.03);animation:hIn .9s ease both;}
+.ew-dot{width:6px;height:6px;background:var(--cyan);border-radius:50%;box-shadow:0 0 8px var(--cyan);animation:blnk 2s infinite;}
+@keyframes blnk{0%,100%{opacity:1;}50%{opacity:.2;}}
+.h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,9.5vw,122px);line-height:.92;letter-spacing:3px;margin-bottom:24px;animation:hIn .9s .15s ease both;}
+.h1 .l1{display:block;color:var(--white);}
+.h1 .l2{display:block;background:linear-gradient(90deg,var(--cyan) 0%,var(--teal) 50%,var(--cyan) 100%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 3s linear infinite;}
+.h1 .l3{display:block;color:transparent;-webkit-text-stroke:1px rgba(0,212,255,0.28);}
+@keyframes shine{to{background-position:200% center;}}
+.hero-sub{font-size:clamp(14px,1.8vw,17px);color:var(--muted);line-height:1.8;max-width:600px;margin:0 auto 16px;font-weight:300;animation:hIn .9s .28s ease both;}
+.hero-doc{display:inline-flex;align-items:center;gap:10px;background:rgba(255,209,102,0.05);border:1px solid rgba(255,209,102,0.18);border-radius:2px;padding:9px 20px;margin-bottom:40px;animation:hIn .9s .38s ease both;}
+.hero-doc i{color:var(--gold);font-size:15px;}
+.hero-doc span{font-size:12.5px;color:rgba(255,209,102,0.88);font-weight:500;}
+.hero-btns{display:flex;align-items:center;justify-content:center;gap:13px;flex-wrap:wrap;animation:hIn .9s .48s ease both;}
+.btn-p{display:inline-flex;align-items:center;gap:8px;background:var(--cyan);color:var(--night);padding:14px 36px;border-radius:3px;font-size:13.5px;font-weight:800;letter-spacing:.5px;text-decoration:none;border:none;cursor:pointer;font-family:'Outfit',sans-serif;position:relative;overflow:hidden;transition:all .35s cubic-bezier(.16,1,.3,1);box-shadow:0 0 35px rgba(0,212,255,0.4),0 4px 22px rgba(0,0,0,0.4);}
+.btn-p::before{content:'';position:absolute;inset:0;background:var(--teal);transform:translateX(-100%) skewX(-12deg);transition:transform .45s cubic-bezier(.16,1,.3,1);}
+.btn-p span,.btn-p i{position:relative;z-index:1;}
+.btn-p:hover::before{transform:translateX(120%) skewX(-12deg);}
+.btn-p:hover{box-shadow:0 0 70px rgba(0,255,204,0.5),0 8px 32px rgba(0,0,0,0.5);transform:translateY(-3px) scale(1.02);}
+.btn-g{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.1);padding:13px 30px;border-radius:3px;font-size:13.5px;font-weight:500;text-decoration:none;cursor:pointer;font-family:'Outfit',sans-serif;backdrop-filter:blur(8px);transition:all .35s;}
+.btn-g:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 22px rgba(0,212,255,0.15);transform:translateY(-2px);}
+.counters{display:flex;max-width:700px;margin:58px auto 0;border:1px solid var(--border);border-radius:5px;overflow:hidden;backdrop-filter:blur(12px);background:rgba(0,212,255,0.018);animation:hIn .9s .62s ease both;}
+.ctr{flex:1;text-align:center;padding:22px 16px;border-right:1px solid var(--border);position:relative;overflow:hidden;transition:background .35s;}
+.ctr:last-child{border-right:none;}
+.ctr:hover{background:rgba(0,212,255,0.035);}
+.ctr::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);transform:scaleX(0);transition:transform .4s;}
+.ctr:hover::after{transform:scaleX(1);}
+.ctr-n{font-family:'Bebas Neue',sans-serif;font-size:38px;letter-spacing:1px;background:linear-gradient(135deg,var(--white),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;display:block;}
+.ctr-l{font-size:9.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:4px;display:block;}
+@keyframes hIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+
+/* TICKER */
+.ticker{padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;background:rgba(0,212,255,0.02);position:relative;}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;bottom:0;width:100px;z-index:2;pointer-events:none;}
+.ticker::before{left:0;background:linear-gradient(to right,var(--night),transparent);}
+.ticker::after{right:0;background:linear-gradient(to left,var(--night),transparent);}
+.t-track{display:flex;gap:44px;animation:tS 22s linear infinite;width:max-content;}
+.t-item{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);white-space:nowrap;}
+.t-item i{color:var(--cyan);font-size:12px;}
+.t-sep{width:3px;height:3px;border-radius:50%;background:var(--faint);}
+@keyframes tS{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* SECTIONS */
+section{padding:110px 5%;}
+.stag{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cyan);margin-bottom:14px;}
+.stag::before{content:'';display:block;width:14px;height:1px;background:var(--cyan);box-shadow:0 0 5px var(--cyan);}
+.sh{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4.8vw,64px);line-height:1;letter-spacing:2px;margin-bottom:12px;}
+.sp{font-size:14.5px;color:var(--muted);line-height:1.8;max-width:480px;font-weight:300;}
+.grad{background:linear-gradient(90deg,var(--cyan),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);}
+.rv.in{opacity:1;transform:translateY(0);}
+.rv-l{opacity:0;transform:translateX(-32px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);}
+.rv-l.in{opacity:1;transform:translateX(0);}
+.rv-r{opacity:0;transform:translateX(32px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);}
+.rv-r.in{opacity:1;transform:translateX(0);}
+.d1{transition-delay:.07s!important;}.d2{transition-delay:.14s!important;}.d3{transition-delay:.21s!important;}.d4{transition-delay:.28s!important;}.d5{transition-delay:.35s!important;}.d6{transition-delay:.42s!important;}
+
+/* CONTENT WRITING BANNER (top of services) */
+.cw-banner{
+  background:linear-gradient(135deg,rgba(0,212,255,0.06),rgba(0,255,204,0.03));
+  border:1px solid rgba(0,212,255,0.2);
+  border-radius:8px;
+  padding:20px 28px;
+  display:flex;align-items:center;gap:20px;
+  max-width:1200px;margin:0 auto 40px;
+  position:relative;overflow:hidden;
+  flex-wrap:wrap;
+}
+.cw-banner::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);}
+.cw-icon{width:52px;height:52px;background:linear-gradient(135deg,rgba(0,212,255,0.15),rgba(0,255,204,0.08));border:1px solid rgba(0,212,255,0.25);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--cyan);flex-shrink:0;}
+.cw-text{flex:1;}
+.cw-text h3{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;margin-bottom:4px;}
+.cw-text p{font-size:13px;color:var(--muted);line-height:1.6;}
+.cw-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--cyan2),var(--teal));color:var(--night);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:6px 14px;border-radius:2px;white-space:nowrap;}
+
+/* DOCTORS */
+#doctors{background:linear-gradient(180deg,var(--night) 0%,var(--dark) 55%,var(--night) 100%);position:relative;overflow:hidden;}
+.doc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;max-width:1200px;margin:0 auto;}
+.doc-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:32px;position:relative;overflow:hidden;backdrop-filter:blur(20px);transition:transform .4s,box-shadow .4s;}
+.doc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);}
+.doc-card:hover{transform:translateY(-7px);box-shadow:0 32px 80px rgba(0,0,0,0.5),0 0 45px rgba(0,212,255,0.07);}
+.doc-hd{display:flex;align-items:center;gap:14px;margin-bottom:20px;}
+.doc-ico{width:56px;height:56px;background:linear-gradient(135deg,rgba(0,212,255,0.13),rgba(0,255,204,0.06));border:1px solid rgba(0,212,255,0.2);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--cyan);flex-shrink:0;}
+.doc-title{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:1px;}
+.doc-desc{font-size:13px;color:var(--muted);line-height:1.75;margin-bottom:20px;}
+.doc-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px;}
+.dpill{display:flex;align-items:center;gap:5px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.13);border-radius:2px;padding:4px 10px;font-size:10.5px;font-weight:700;letter-spacing:.5px;color:var(--cyan);}
+.dpill i{font-size:9px;}
+.doc-mets{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.dm{background:rgba(255,209,102,0.03);border:1px solid rgba(255,209,102,0.1);border-radius:5px;padding:14px;text-align:center;transition:all .3s;}
+.dm:hover{border-color:rgba(255,209,102,0.22);background:rgba(255,209,102,0.055);}
+.dm-n{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1px;color:var(--gold);display:block;}
+.dm-l{font-size:9.5px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:1px;}
+.pain-list{list-style:none;margin-top:32px;display:flex;flex-direction:column;gap:12px;}
+.pain-item{display:flex;align-items:flex-start;gap:13px;background:var(--card);border:1px solid var(--border);border-radius:5px;padding:16px 17px;transition:all .35s cubic-bezier(.16,1,.3,1);position:relative;overflow:hidden;}
+.pain-item::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--cyan);transform:scaleY(0);transition:transform .35s;transform-origin:bottom;}
+.pain-item:hover{border-color:rgba(0,212,255,0.2);transform:translateX(8px);background:rgba(0,212,255,0.025);}
+.pain-item:hover::before{transform:scaleY(1);}
+.pain-ico{width:37px;height:37px;flex-shrink:0;background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.13);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--cyan);}
+.pain-txt h4{font-size:13px;font-weight:600;margin-bottom:2px;}
+.pain-txt p{font-size:11.5px;color:var(--muted);line-height:1.6;}
+
+/* SERVICES */
+#services{background:var(--dark);position:relative;overflow:hidden;}
+#services::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--teal),transparent);}
+.svc-hdr{display:flex;align-items:flex-end;justify-content:space-between;max-width:1200px;margin:0 auto 28px;flex-wrap:wrap;gap:20px;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;max-width:1200px;margin:0 auto;background:var(--border);border:1px solid var(--border);border-radius:7px;overflow:hidden;}
+.svc-card{background:var(--dark);padding:32px 26px;position:relative;overflow:hidden;transition:all .4s cubic-bezier(.16,1,.3,1);cursor:default;}
+.svc-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,212,255,0.05),rgba(0,255,204,0.025));opacity:0;transition:opacity .4s;}
+.svc-card:hover{background:var(--deep);z-index:1;box-shadow:0 0 70px rgba(0,0,0,0.5),0 0 35px rgba(0,212,255,0.05);}
+.svc-card:hover::after{opacity:1;}
+.svc-n{font-family:'Bebas Neue',sans-serif;font-size:48px;letter-spacing:2px;color:rgba(0,212,255,0.05);position:absolute;top:14px;right:17px;line-height:1;}
+.svc-ico{width:50px;height:50px;background:linear-gradient(135deg,rgba(0,212,255,0.1),rgba(0,255,204,0.05));border:1px solid rgba(0,212,255,0.18);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;color:var(--cyan);margin-bottom:17px;transition:all .4s;position:relative;z-index:1;}
+.svc-card:hover .svc-ico{box-shadow:0 0 28px rgba(0,212,255,0.3);transform:scale(1.1) rotate(-4deg);}
+.svc-t{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;margin-bottom:8px;position:relative;z-index:1;}
+.svc-d{font-size:12.5px;color:var(--muted);line-height:1.7;margin-bottom:14px;position:relative;z-index:1;}
+.svc-tags{display:flex;flex-wrap:wrap;gap:5px;position:relative;z-index:1;}
+.stg{font-size:9.5px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:2px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.1);color:rgba(0,212,255,0.55);}
+
+/* VIDEO SHOWCASE */
+#video-showcase{background:var(--night);position:relative;overflow:hidden;}
+#video-showcase::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--teal),var(--cyan),transparent);}
+.vs-intro{text-align:center;max-width:700px;margin:0 auto 16px;}
+/* The "we can create like this" line */
+.vs-badge-line{
+  text-align:center;
+  margin-bottom:44px;
+}
+.vs-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,rgba(0,212,255,0.08),rgba(0,255,204,0.04));
+  border:1px solid rgba(0,212,255,0.22);
+  border-radius:30px;
+  padding:10px 22px;
+  font-size:13px;font-weight:600;
+  color:var(--white);
+}
+.vs-badge i{color:var(--cyan);font-size:14px;}
+.vs-badge span{color:var(--cyan);}
+/* Video grid */
+.videos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto;}
+/* Instagram embed wrapper */
+.ig-embed-wrap{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+  overflow:hidden;
+  position:relative;
+  transition:all .4s cubic-bezier(.16,1,.3,1);
+  display:flex;flex-direction:column;
+}
+.ig-embed-wrap:hover{
+  transform:translateY(-6px);
+  border-color:rgba(0,212,255,0.28);
+  box-shadow:0 20px 60px rgba(0,0,0,0.5),0 0 35px rgba(0,212,255,0.07);
+}
+.ig-embed-label{
+  padding:10px 14px;
+  background:linear-gradient(135deg,rgba(0,212,255,0.07),rgba(0,255,204,0.03));
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;gap:8px;
+}
+.ig-embed-label i{color:var(--cyan);font-size:13px;}
+.ig-embed-label span{font-size:11px;font-weight:700;letter-spacing:.5px;color:var(--white);}
+.ig-embed-label .ig-cat{font-size:10px;color:var(--muted);margin-left:auto;}
+.ig-frame-wrap{
+  position:relative;
+  width:100%;
+  background:var(--deep);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+}
+/* Clickable overlay to open Instagram */
+.ig-open-btn{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  padding:40px 24px;
+  text-decoration:none;
+  color:var(--white);
+  width:100%;
+  transition:background .3s;
+  border-radius:0;
+}
+.ig-open-btn:hover{background:rgba(0,212,255,0.05);}
+.ig-play-ring{
+  width:70px;height:70px;
+  background:linear-gradient(135deg,var(--cyan2),var(--teal));
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;color:var(--night);
+  box-shadow:0 0 30px rgba(0,212,255,0.45);
+  transition:all .3s;
+  flex-shrink:0;
+}
+.ig-embed-wrap:hover .ig-play-ring{
+  transform:scale(1.1);
+  box-shadow:0 0 55px rgba(0,255,204,0.6);
+  background:linear-gradient(135deg,var(--teal),var(--cyan));
+}
+.ig-open-title{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;text-align:center;line-height:1.2;color:var(--white);}
+.ig-open-sub{font-size:11px;color:var(--muted);text-align:center;}
+.ig-open-link{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25);
+  border-radius:20px;padding:6px 14px;
+  font-size:11px;font-weight:600;color:var(--cyan);
+  margin-top:4px;
+  transition:all .25s;
+}
+.ig-open-btn:hover .ig-open-link{background:rgba(0,212,255,0.2);border-color:rgba(0,212,255,0.5);}
+/* Reel stats bar */
+.ig-stats{
+  padding:10px 14px;border-top:1px solid var(--border);
+  display:flex;gap:16px;align-items:center;background:rgba(0,0,0,0.2);
+}
+.ig-stat{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:5px;}
+.ig-stat i{color:var(--cyan);font-size:9px;}
+
+/* ILLUSTRATIONS */
+#illustrations{background:var(--dark);position:relative;overflow:hidden;}
+#illustrations::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cobalt),var(--cyan),transparent);}
+.illus-intro{text-align:center;max-width:700px;margin:0 auto 44px;}
+.illus-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto;}
+.illus-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;overflow:hidden;position:relative;transition:all .4s cubic-bezier(.16,1,.3,1);}
+.illus-card:hover{transform:translateY(-7px) scale(1.01);border-color:rgba(0,212,255,0.28);box-shadow:0 22px 65px rgba(0,0,0,0.5),0 0 30px rgba(0,212,255,0.07);}
+.illus-img-wrap{position:relative;overflow:hidden;background:white;}
+.illus-img-wrap img{width:100%;height:280px;object-fit:cover;object-position:center top;transition:transform .5s cubic-bezier(.16,1,.3,1);display:block;}
+.illus-card:hover .illus-img-wrap img{transform:scale(1.05);}
+.illus-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,4,10,0.9) 0%,transparent 60%);opacity:0;transition:opacity .35s;}
+.illus-card:hover .illus-img-overlay{opacity:1;}
+.illus-footer{padding:16px 18px;display:flex;align-items:center;justify-content:space-between;}
+.illus-name{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:1px;}
+.illus-sub{font-size:11px;color:var(--muted);}
+.illus-tag{font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--cyan);background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.15);padding:3px 10px;border-radius:2px;}
+
+/* POSTER CATEGORIES */
+#posters{background:var(--night);position:relative;overflow:hidden;}
+.poster-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1200px;margin:44px auto 0;}
+.poster-cat{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:28px 20px;text-align:center;transition:all .4s cubic-bezier(.16,1,.3,1);cursor:default;position:relative;overflow:hidden;}
+.poster-cat::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);transform:scaleX(0);transition:transform .4s;}
+.poster-cat:hover::before{transform:scaleX(1);}
+.poster-cat:hover{transform:translateY(-7px);border-color:rgba(0,212,255,0.25);box-shadow:0 20px 55px rgba(0,0,0,0.4),0 0 25px rgba(0,212,255,0.06);}
+.poster-cat-ico{width:60px;height:60px;margin:0 auto 16px;background:linear-gradient(135deg,rgba(0,212,255,0.1),rgba(0,255,204,0.05));border:1px solid rgba(0,212,255,0.18);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--cyan);transition:all .4s;}
+.poster-cat:hover .poster-cat-ico{transform:scale(1.1) rotate(-5deg);box-shadow:0 0 25px rgba(0,212,255,0.3);}
+.poster-cat-name{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;margin-bottom:6px;}
+.poster-cat-desc{font-size:11.5px;color:var(--muted);line-height:1.6;}
+
+/* LOGO SECTION */
+#logo-design{background:var(--dark);position:relative;overflow:hidden;}
+#logo-design::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.logo-wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;max-width:1200px;margin:0 auto;}
+.logo-visual{position:relative;}
+.logo-showcase{background:var(--panel);border:1px solid rgba(255,209,102,0.18);border-radius:8px;padding:36px;backdrop-filter:blur(20px);position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s;}
+.logo-showcase::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.logo-showcase:hover{transform:translateY(-6px);box-shadow:0 28px 75px rgba(0,0,0,0.5),0 0 40px rgba(255,209,102,0.06);}
+.logo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px;}
+.logo-sample{background:var(--deep);border:1px solid rgba(255,209,102,0.1);border-radius:6px;height:80px;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:1px;transition:all .3s;cursor:default;}
+.logo-sample:hover{border-color:rgba(255,209,102,0.3);background:rgba(255,209,102,0.04);}
+.logo-sample-1{color:var(--cyan);font-size:18px;}
+.logo-sample-2{color:var(--teal);font-size:12px;letter-spacing:3px;}
+.logo-sample-3{color:var(--gold);}
+.logo-sample-4{color:#a855f7;font-size:16px;}
+.logo-sample-5{color:var(--white);font-style:italic;}
+.logo-sample-6{color:var(--cyan2);font-size:13px;letter-spacing:2px;}
+.logo-types{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;}
+.logo-type-tag{font-size:10.5px;font-weight:600;color:var(--gold);background:rgba(255,209,102,0.07);border:1px solid rgba(255,209,102,0.15);border-radius:2px;padding:4px 10px;}
+
+.logo-feats{display:flex;flex-direction:column;gap:12px;margin-top:26px;}
+.logo-feat{display:flex;align-items:flex-start;gap:10px;font-size:13px;}
+.logo-feat i{color:var(--gold);font-size:13px;margin-top:1px;width:14px;flex-shrink:0;}
+.logo-feat span{color:var(--muted);line-height:1.5;}
+
+/* AMAZON A+ */
+#amazon{background:var(--night);position:relative;overflow:hidden;}
+.amazon-wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;max-width:1200px;margin:0 auto;}
+.amz-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:28px;backdrop-filter:blur(20px);position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s;}
+.amz-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.amz-card:hover{transform:translateY(-6px);box-shadow:0 28px 75px rgba(0,0,0,0.5),0 0 40px rgba(255,209,102,0.06);}
+.amz-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,rgba(255,209,102,0.12),rgba(240,165,0,0.07));border:1px solid rgba(255,209,102,0.22);border-radius:2px;padding:5px 12px;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
+.amz-details{display:flex;flex-direction:column;gap:14px;margin-top:20px;}
+.amz-detail-item{background:rgba(255,209,102,0.03);border:1px solid rgba(255,209,102,0.08);border-radius:6px;padding:16px 18px;transition:all .3s;position:relative;overflow:hidden;}
+.amz-detail-item::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);transform:scaleY(0);transition:transform .3s;transform-origin:bottom;}
+.amz-detail-item:hover{border-color:rgba(255,209,102,0.2);transform:translateX(6px);}
+.amz-detail-item:hover::before{transform:scaleY(1);}
+.amz-di-header{display:flex;align-items:center;gap:10px;margin-bottom:5px;}
+.amz-di-ico{width:32px;height:32px;background:rgba(255,209,102,0.08);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--gold);flex-shrink:0;}
+.amz-di-title{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.5px;color:var(--gold);}
+.amz-di-desc{font-size:12px;color:var(--muted);line-height:1.6;padding-left:42px;}
+.amz-feats{list-style:none;display:flex;flex-direction:column;gap:9px;margin-top:20px;}
+.amz-feat{display:flex;align-items:flex-start;gap:9px;font-size:13px;}
+.amz-feat i{color:var(--gold);font-size:12px;margin-top:1px;width:13px;flex-shrink:0;}
+.amz-feat span{color:var(--muted);line-height:1.5;}
+
+/* THUMBNAILS */
+#thumbnails{background:var(--dark);position:relative;overflow:hidden;}
+.thumb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1200px;margin:50px auto 0;}
+.thumb-item{border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:var(--deep);border:1px solid var(--border);position:relative;cursor:pointer;transition:all .35s;}
+.thumb-item:hover{border-color:rgba(0,212,255,0.25);transform:scale(1.04);box-shadow:0 14px 45px rgba(0,0,0,0.4),0 0 20px rgba(0,212,255,0.06);}
+.thumb-canvas{width:100%;height:100%;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.thumb-overlay{position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.6);border:1px solid rgba(0,212,255,0.2);border-radius:2px;padding:3px 7px;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--cyan);}
+
+/* PROCESS */
+#process{background:var(--night);position:relative;}
+.proc-wrap{max-width:860px;margin:54px auto 0;position:relative;}
+.proc-vl{position:absolute;left:30px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,rgba(0,212,255,0.22) 8%,rgba(0,212,255,0.22) 92%,transparent);}
+.proc-steps{display:flex;flex-direction:column;}
+.proc-step{display:flex;gap:32px;align-items:flex-start;padding:30px 0;border-bottom:1px solid rgba(0,212,255,0.04);}
+.proc-step:last-child{border-bottom:none;}
+.proc-step:hover .proc-c{border-color:rgba(0,212,255,0.2);transform:translateX(8px);}
+.proc-num{width:60px;height:60px;flex-shrink:0;border:1px solid rgba(0,212,255,0.22);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:21px;letter-spacing:1px;color:var(--cyan);background:var(--night);position:relative;z-index:1;transition:all .35s;}
+.proc-step:hover .proc-num{background:rgba(0,212,255,0.07);box-shadow:0 0 22px rgba(0,212,255,0.22);}
+.proc-c{flex:1;background:var(--panel);border:1px solid var(--border);border-radius:5px;padding:18px 20px;transition:all .4s cubic-bezier(.16,1,.3,1);}
+.proc-c-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;}
+.proc-c h3{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;}
+.proc-ico2{width:33px;height:33px;background:rgba(0,212,255,0.07);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--cyan);}
+.proc-c p{font-size:12.5px;color:var(--muted);line-height:1.7;}
+
+/* PRICING */
+#pricing{background:var(--dark);position:relative;overflow:hidden;}
+#pricing::before{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:700px;height:380px;background:radial-gradient(ellipse,rgba(0,212,255,0.065),transparent 60%);}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px;}
+.price-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:32px 26px;position:relative;overflow:hidden;transition:all .4s cubic-bezier(.16,1,.3,1);}
+.price-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,212,255,0.28),transparent);transform:scaleX(0);transition:transform .4s;}
+.price-card:hover::before{transform:scaleX(1);}
+.price-card:hover{border-color:rgba(0,212,255,0.22);transform:translateY(-9px);box-shadow:0 28px 75px rgba(0,0,0,0.5),0 0 35px rgba(0,212,255,0.06);}
+.price-card.featured{background:linear-gradient(135deg,rgba(0,212,255,0.07),rgba(0,255,204,0.035));border-color:rgba(0,212,255,0.32);box-shadow:0 0 65px rgba(0,212,255,0.07);}
+.price-badge{position:absolute;top:15px;right:15px;background:linear-gradient(135deg,var(--cyan2),var(--teal));color:var(--night);font-size:8.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:2px;}
+.pt-type{font-size:9.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--cyan);margin-bottom:7px;display:flex;align-items:center;gap:5px;}
+.pt-range{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;margin-bottom:4px;line-height:1;}
+.pt-range sub{font-size:12px;font-weight:300;color:var(--muted);font-family:'Outfit',sans-serif;letter-spacing:0;}
+.pt-note{font-size:12px;color:var(--muted);margin-bottom:20px;line-height:1.6;}
+.pt-feats{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px;}
+.pt-feats li{display:flex;align-items:center;gap:8px;font-size:12.5px;}
+.pt-feats li i{color:var(--cyan);font-size:12px;width:13px;flex-shrink:0;}
+.pt-btn{width:100%;padding:12px;border-radius:3px;font-size:12.5px;font-weight:700;letter-spacing:.5px;cursor:pointer;font-family:'Outfit',sans-serif;transition:all .3s;}
+.pt-btn-line{background:transparent;border:1px solid rgba(0,212,255,0.28);color:var(--cyan);}
+.pt-btn-line:hover{border-color:var(--cyan);background:rgba(0,212,255,0.07);}
+.pt-btn-fill{background:linear-gradient(135deg,var(--cyan2),var(--teal));border:none;color:var(--night);box-shadow:0 0 22px rgba(0,212,255,0.28);}
+.pt-btn-fill:hover{box-shadow:0 0 45px rgba(0,212,255,0.5);transform:translateY(-2px);}
+
+/* REVIEWS */
+#reviews{background:var(--night);position:relative;overflow:hidden;}
+.rev-wrap{overflow:hidden;position:relative;margin-top:46px;}
+.rev-wrap::before,.rev-wrap::after{content:'';position:absolute;top:0;bottom:0;width:160px;z-index:2;pointer-events:none;}
+.rev-wrap::before{left:0;background:linear-gradient(to right,var(--night),transparent);}
+.rev-wrap::after{right:0;background:linear-gradient(to left,var(--night),transparent);}
+.rev-track{display:flex;gap:16px;width:max-content;animation:revS 28s linear infinite;}
+.rev-track:hover{animation-play-state:paused;}
+@keyframes revS{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.rev-card{width:295px;flex-shrink:0;background:var(--panel);border:1px solid var(--border);border-radius:7px;padding:22px 20px;backdrop-filter:blur(12px);transition:all .3s;}
+.rev-card:hover{border-color:rgba(0,212,255,0.2);transform:translateY(-5px);box-shadow:0 18px 55px rgba(0,0,0,0.4);}
+.rev-q{font-family:'Bebas Neue',sans-serif;font-size:32px;color:rgba(0,212,255,0.17);line-height:1;margin-bottom:8px;}
+.rev-t{font-size:12px;color:rgba(240,246,255,.7);line-height:1.7;margin-bottom:14px;font-weight:300;}
+.rev-auth{display:flex;align-items:center;gap:9px;}
+.rev-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:13px;color:white;flex-shrink:0;}
+.rev-name{font-size:12px;font-weight:600;}
+.rev-role{font-size:10px;color:var(--muted);}
+.rev-stars{display:flex;gap:2px;margin-top:2px;}
+.rev-stars i{color:var(--gold);font-size:8px;}
+
+/* CTA */
+#cta{background:var(--dark);position:relative;overflow:hidden;}
+.cta-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(0,212,255,0.07),transparent 60%);}
+.cta-in{max-width:760px;margin:0 auto;text-align:center;position:relative;z-index:1;}
+.cta-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,7.5vw,90px);letter-spacing:3px;line-height:.92;margin-bottom:14px;}
+.cta-sub{font-size:15px;color:var(--muted);margin-bottom:40px;line-height:1.75;font-weight:300;}
+.cta-btns{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;}
+.cta-main{display:inline-flex;align-items:center;gap:8px;background:var(--cyan);color:var(--night);padding:16px 46px;border-radius:3px;font-size:14px;font-weight:800;letter-spacing:.8px;text-decoration:none;font-family:'Outfit',sans-serif;transition:all .35s cubic-bezier(.16,1,.3,1);box-shadow:0 0 55px rgba(0,212,255,0.35);position:relative;overflow:hidden;}
+.cta-main::before{content:'';position:absolute;inset:0;background:var(--teal);transform:translateX(-100%);transition:transform .4s cubic-bezier(.16,1,.3,1);}
+.cta-main span,.cta-main i{position:relative;z-index:1;}
+.cta-main:hover::before{transform:translateX(0);}
+.cta-main:hover{transform:translateY(-4px);box-shadow:0 0 90px rgba(0,255,204,0.5),0 14px 45px rgba(0,0,0,0.5);}
+
+/* FOOTER */
+footer{background:var(--night);border-top:1px solid var(--border);padding:56px 5% 24px;}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:46px;max-width:1200px;margin:0 auto 40px;}
+.foot-logo{display:flex;align-items:center;gap:11px;margin-bottom:12px;text-decoration:none;}
+.flm{width:36px;height:36px;}
+.flm svg{width:100%;height:100%;filter:drop-shadow(0 0 7px rgba(0,212,255,0.5));}
+.foot-logo-name{font-family:'Bebas Neue',sans-serif;font-size:19px;letter-spacing:2px;}
+.foot-logo-name span{color:var(--cyan);}
+.foot-tag{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:14px;}
+.foot-soc{display:flex;gap:7px;}
+.socb{width:33px;height:33px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.1);border-radius:3px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;text-decoration:none;transition:all .3s;}
+.socb:hover{background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.3);color:var(--cyan);transform:translateY(-2px);}
+.foot-col h4{font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:1.5px;margin-bottom:13px;color:var(--white);}
+.foot-links{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.foot-links a{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:5px;transition:color .2s,transform .2s;}
+.foot-links a i{font-size:8px;opacity:.38;}
+.foot-links a:hover{color:var(--cyan);transform:translateX(4px);}
+.foot-bot{max-width:1200px;margin:0 auto;padding-top:17px;border-top:1px solid rgba(0,212,255,0.05);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.foot-copy,.foot-love{font-size:11px;color:var(--muted);}
+.foot-love span{color:var(--cyan);}
+
+/* CHATBOT */
+.chat-fab{position:fixed;bottom:26px;right:26px;width:56px;height:56px;background:linear-gradient(135deg,var(--cyan2),var(--teal));border-radius:50%;border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5000;box-shadow:0 0 32px rgba(0,212,255,0.45),0 5px 18px rgba(0,0,0,0.4);transition:all .35s;font-size:21px;color:var(--night);}
+.chat-fab:hover{transform:scale(1.12);box-shadow:0 0 65px rgba(0,212,255,0.65);}
+.chat-win{position:fixed;bottom:96px;right:26px;width:365px;background:var(--dark);border:1px solid rgba(0,212,255,0.2);border-radius:11px;overflow:hidden;z-index:4999;box-shadow:0 22px 75px rgba(0,0,0,0.7);display:none;flex-direction:column;transform-origin:bottom right;transition:all .35s cubic-bezier(.16,1,.3,1);opacity:0;transform:scale(.85) translateY(14px);}
+.chat-win.show{display:flex;opacity:1;transform:scale(1) translateY(0);}
+.chat-hd{background:linear-gradient(135deg,rgba(0,212,255,0.1),rgba(0,255,204,0.055));padding:14px 16px;display:flex;align-items:center;gap:11px;border-bottom:1px solid rgba(0,212,255,0.1);}
+.chat-hd-av{width:36px;height:36px;background:linear-gradient(135deg,var(--cyan2),var(--teal));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--night);flex-shrink:0;}
+.chat-hd-nm{font-weight:700;font-size:13px;}
+.chat-hd-st{font-size:9.5px;color:#4ade80;display:flex;align-items:center;gap:4px;}
+.st-dot{width:5px;height:5px;background:#4ade80;border-radius:50%;animation:blnk 2s infinite;}
+.chat-msgs{max-height:290px;overflow-y:auto;padding:13px;display:flex;flex-direction:column;gap:8px;}
+.chat-msgs::-webkit-scrollbar{width:2px;}
+.chat-msgs::-webkit-scrollbar-thumb{background:rgba(0,212,255,0.28);}
+.cm{display:flex;gap:6px;align-items:flex-end;animation:cmPop .3s cubic-bezier(.16,1,.3,1) both;}
+@keyframes cmPop{from{opacity:0;transform:translateY(7px);}to{opacity:1;transform:translateY(0);}}
+.cm.user{flex-direction:row-reverse;}
+.cm-b{max-width:80%;padding:9px 12px;border-radius:9px;font-size:11.5px;line-height:1.6;}
+.cm.bot .cm-b{background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.14);color:var(--white);border-bottom-left-radius:2px;}
+.cm.user .cm-b{background:linear-gradient(135deg,var(--cyan2),var(--teal));color:var(--night);font-weight:500;border-bottom-right-radius:2px;}
+.cm-av{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;flex-shrink:0;}
+.bot-av{background:linear-gradient(135deg,var(--cyan2),var(--teal));color:var(--night);}
+.usr-av{background:rgba(255,255,255,0.07);color:var(--muted);}
+.typing2{display:flex;gap:3px;align-items:center;padding:1px 4px;}
+.td{width:6px;height:6px;background:var(--cyan);border-radius:50%;animation:tBnc 1.2s infinite;}
+.td:nth-child(2){animation-delay:.2s;}
+.td:nth-child(3){animation-delay:.4s;}
+@keyframes tBnc{0%,60%,100%{transform:translateY(0);}30%{transform:translateY(-5px);}}
+.chat-qr{display:flex;flex-wrap:wrap;gap:5px;padding:8px 12px;border-top:1px solid rgba(0,212,255,0.07);background:rgba(0,0,0,0.14);}
+.qr{background:rgba(0,212,255,0.065);border:1px solid rgba(0,212,255,0.16);border-radius:2px;padding:4px 9px;font-size:10px;color:var(--cyan);cursor:pointer;font-weight:700;font-family:'Outfit',sans-serif;transition:all .2s;}
+.qr:hover{background:rgba(0,212,255,0.14);border-color:rgba(0,212,255,0.38);}
+.chat-ir{display:flex;align-items:center;gap:7px;padding:10px 12px;border-top:1px solid rgba(0,212,255,0.07);}
+.chat-i{flex:1;background:rgba(255,255,255,0.035);border:1px solid rgba(0,212,255,0.11);border-radius:3px;padding:8px 12px;font-size:12px;color:var(--white);font-family:'Outfit',sans-serif;outline:none;transition:border-color .3s;}
+.chat-i:focus{border-color:rgba(0,212,255,0.32);}
+.chat-i::placeholder{color:var(--muted);}
+.chat-s{width:33px;height:33px;background:linear-gradient(135deg,var(--cyan2),var(--teal));border:none;border-radius:3px;color:var(--night);font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s;}
+.chat-s:hover{transform:scale(1.08);box-shadow:0 0 14px rgba(0,212,255,0.38);}
+
+@media(max-width:1024px){.svc-grid{grid-template-columns:repeat(2,1fr);}.price-grid{grid-template-columns:1fr 1fr;}.foot-grid{grid-template-columns:1fr 1fr;}.doc-wrap{grid-template-columns:1fr;gap:44px;}.amazon-wrap{grid-template-columns:1fr;gap:44px;}.videos-grid{grid-template-columns:repeat(2,1fr);}.illus-grid{grid-template-columns:repeat(2,1fr);}.poster-grid{grid-template-columns:repeat(3,1fr);}.thumb-grid{grid-template-columns:repeat(3,1fr);}.logo-wrap{grid-template-columns:1fr;gap:44px;}}
+@media(max-width:768px){.nav-links,.nav-cta{display:none;}.hamburger{display:flex;}.svc-grid{grid-template-columns:1fr;}.price-grid{grid-template-columns:1fr;}.counters{flex-wrap:wrap;}.ctr{min-width:42%;}.proc-vl{display:none;}.chat-win{width:calc(100vw - 22px);right:11px;}.chat-fab{right:14px;bottom:18px;}.foot-grid{grid-template-columns:1fr;}.videos-grid{grid-template-columns:1fr;}.illus-grid{grid-template-columns:1fr;}.poster-grid{grid-template-columns:repeat(2,1fr);}.thumb-grid{grid-template-columns:repeat(2,1fr);}nav{padding:12px 4%;}}
+@media(max-width:480px){.proc-step{flex-direction:column;gap:10px;}.poster-grid{grid-template-columns:1fr;}.thumb-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div id="prog"><div id="prog-bar"></div></div>
+<div id="cur"></div><div id="cur-trail"></div><div id="cur-aura"></div>
+
+<div class="mob-nav" id="mobNav">
+  <button class="mob-close" id="mobClose"><i class="fas fa-times"></i></button>
+  <a href="#services">Services</a>
+  <a href="#video-showcase">Video Style</a>
+  <a href="#illustrations">Illustrations</a>
+  <a href="#amazon">Amazon A+</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#reviews">Reviews</a>
+  <a href="https://calendly.com/tmd-vcure/30min" target="_blank" style="color:var(--cyan)">Book Call</a>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#hero" class="nav-logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="22" fill="url(#nbg)"/>
+        <ellipse cx="24" cy="36" rx="14" ry="7" fill="url(#nrg)" opacity="0.75"/>
+        <path d="M10 14L18.5 34L24 22L29.5 34L38 14" stroke="white" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="20" cy="16" rx="5" ry="2.5" fill="white" opacity="0.07"/>
+        <defs>
+          <radialGradient id="nbg" cx="40%" cy="32%" r="60%"><stop offset="0%" stop-color="#1e1e40"/><stop offset="45%" stop-color="#09101f"/><stop offset="100%" stop-color="#1e0038"/></radialGradient>
+          <radialGradient id="nrg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#cc0048" stop-opacity=".75"/><stop offset="100%" stop-color="#cc0048" stop-opacity="0"/></radialGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <span class="logo-name"><span>V</span>CURE</span>
+      <span class="logo-sub">Media Agency</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#video-showcase">Video Style</a></li>
+    <li><a href="#illustrations">Illustrations</a></li>
+    <li><a href="#posters">Posters</a></li>
+    <li><a href="#amazon">Amazon A+</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <a href="https://calendly.com/tmd-vcure/30min" target="_blank" class="nav-cta">
+    <i class="fas fa-calendar-check"></i>Book Free Call
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div><div class="grid-bg"></div>
+  <div class="rings"><div class="ring"></div><div class="ring"></div><div class="ring"></div></div>
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
+  <div id="pts"></div>
+  <div class="hero-in">
+    <div class="eyebrow"><span class="ew-dot"></span>Elite Social Media Agency — Est. 2024</div>
+    <h1 class="h1">
+      <span class="l1">YOUR BRAND.</span>
+      <span class="l2">AMPLIFIED.</span>
+      <span class="l3">DOMINATING.</span>
+    </h1>
+    <p class="hero-sub">We build elite digital presences for busy doctors, teachers &amp; professionals. Posts · Reels · Illustrations · Amazon A+ · Thumbnails · Websites · Content Writing.</p>
+    <div class="hero-doc"><i class="fas fa-stethoscope"></i><span>Specialized for Busy Doctors &amp; Medical Professionals</span></div>
+    <div class="hero-btns">
+      <a href="https://calendly.com/tmd-vcure/30min" target="_blank" class="btn-p magnetic"><i class="fas fa-calendar-check"></i><span>Book Free 30-Min Call</span></a>
+      <a href="#services" class="btn-g magnetic"><i class="fas fa-arrow-down"></i>See Our Work</a>
+    </div>
+    <div class="counters">
+      <div class="ctr"><span class="ctr-n" data-target="78" data-suffix="+">0</span><span class="ctr-l">Clients Served</span></div>
+      <div class="ctr"><span class="ctr-n" data-target="3" data-suffix="x">0</span><span class="ctr-l">Avg. Growth</span></div>
+      <div class="ctr"><span class="ctr-n" data-target="100" data-suffix="%">0</span><span class="ctr-l">Brand-Managed</span></div>
+      <div class="ctr"><span class="ctr-n" data-target="24" data-suffix="/7">0</span><span class="ctr-l">Support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="t-track">
+    <div class="t-item"><i class="fab fa-instagram"></i>Instagram Management</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-film"></i>Reels &amp; Shorts</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-palette"></i>Graphic Design</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-drafting-compass"></i>Illustrations</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fab fa-amazon"></i>Amazon A+ Content</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-image"></i>Thumbnails</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-pen-nib"></i>Content Writing</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-code"></i>Website Development</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-chart-line"></i>Growth Strategy</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-stethoscope"></i>Doctor Branding</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-layer-group"></i>Logo Design</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-rocket"></i>Viral Strategy</div><div class="t-sep"></div>
+    <!-- duplicate -->
+    <div class="t-item"><i class="fab fa-instagram"></i>Instagram Management</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-film"></i>Reels &amp; Shorts</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-palette"></i>Graphic Design</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-drafting-compass"></i>Illustrations</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fab fa-amazon"></i>Amazon A+ Content</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-image"></i>Thumbnails</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-pen-nib"></i>Content Writing</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-code"></i>Website Development</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-chart-line"></i>Growth Strategy</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-stethoscope"></i>Doctor Branding</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-layer-group"></i>Logo Design</div><div class="t-sep"></div>
+    <div class="t-item"><i class="fas fa-rocket"></i>Viral Strategy</div><div class="t-sep"></div>
+  </div>
+</div>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="doc-wrap">
+    <div class="rv-l">
+      <div class="doc-card tilt">
+        <div class="doc-hd"><div class="doc-ico"><i class="fas fa-user-md"></i></div><div class="doc-title">Built for<br><span class="grad">Busy Doctors</span></div></div>
+        <p class="doc-desc">You spend 10+ hours a day caring for patients. The last thing you need is stress about posting content, replying to DMs, or managing your brand. That's exactly what Vcure is for.</p>
+        <div class="doc-pills"><div class="dpill"><i class="fas fa-clock"></i>Zero Time Required</div><div class="dpill"><i class="fas fa-shield-alt"></i>Done-For-You</div><div class="dpill"><i class="fas fa-user-check"></i>Fully Managed</div><div class="dpill"><i class="fas fa-chart-line"></i>Real Growth</div></div>
+        <div class="doc-mets"><div class="dm"><span class="dm-n">10h+</span><span class="dm-l">Saved Weekly</span></div><div class="dm"><span class="dm-n">5x</span><span class="dm-l">Patient Reach</span></div></div>
+      </div>
+    </div>
+    <div class="rv-r">
+      <div class="stag"><i class="fas fa-heartbeat"></i>For Medical Professionals</div>
+      <h2 class="sh">Doctors Deserve a<br><span class="grad">Powerful Online Presence</span></h2>
+      <p class="sp">While you're treating patients, your digital presence should work for you — attracting patients, building trust, establishing authority.</p>
+      <ul class="pain-list">
+        <li class="pain-item rv d1"><div class="pain-ico"><i class="fas fa-clock"></i></div><div class="pain-txt"><h4>No Time for Social Media</h4><p>Your shifts leave no room for content. We handle everything — posts, reels, stories, and replies.</p></div></li>
+        <li class="pain-item rv d2"><div class="pain-ico"><i class="fas fa-users"></i></div><div class="pain-txt"><h4>Missing Patient Connections</h4><p>Patients research doctors online before visiting. A strong profile means more trust and bookings.</p></div></li>
+        <li class="pain-item rv d3"><div class="pain-ico"><i class="fas fa-award"></i></div><div class="pain-txt"><h4>Under-Recognized Expertise</h4><p>Your knowledge is extraordinary. We transform it into content that makes you the go-to expert.</p></div></li>
+        <li class="pain-item rv d4"><div class="pain-ico"><i class="fas fa-chalkboard-teacher"></i></div><div class="pain-txt"><h4>Also for Teachers &amp; Educators</h4><p>Grow your audience, sell courses, and build your personal brand — effortlessly.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <!-- CONTENT WRITING BANNER at the top -->
+  <div class="cw-banner rv">
+    <div class="cw-icon"><i class="fas fa-pen-nib"></i></div>
+    <div class="cw-text">
+      <h3>Content Writing — <span class="grad">We Provide It</span></h3>
+      <p>From caption copy to full blog articles, medical scripts, course descriptions, and LinkedIn posts — our professional writers craft every word for your brand voice.</p>
+    </div>
+    <div class="cw-badge"><i class="fas fa-check-circle"></i>Included in All Plans</div>
+  </div>
+  <div class="svc-hdr">
+    <div><div class="stag rv"><i class="fas fa-briefcase"></i>What We Do</div><h2 class="sh rv">Our <span class="grad">Services</span></h2></div>
+    <p class="sp rv" style="text-align:right;max-width:260px;">Full-stack digital marketing tailored to your profession and goals.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card tilt rv d1"><div class="svc-n">01</div><div class="svc-ico"><i class="fab fa-instagram"></i></div><h3 class="svc-t">Social Media Management</h3><p class="svc-d">Complete done-for-you management of Instagram, LinkedIn, Facebook. Strategy, content, scheduling, engagement.</p><div class="svc-tags"><span class="stg">Daily Posting</span><span class="stg">Content Calendar</span><span class="stg">Engagement</span><span class="stg">Analytics</span></div></div>
+    <div class="svc-card tilt rv d2"><div class="svc-n">02</div><div class="svc-ico"><i class="fas fa-film"></i></div><h3 class="svc-t">Reels &amp; Video Editing</h3><p class="svc-d">Viral-optimized short-form videos that stop the scroll. Professional editing with captions, transitions, trending audio.</p><div class="svc-tags"><span class="stg">Reels</span><span class="stg">TikTok</span><span class="stg">YT Shorts</span><span class="stg">Trending Hooks</span></div></div>
+    <div class="svc-card tilt rv d3"><div class="svc-n">03</div><div class="svc-ico"><i class="fas fa-palette"></i></div><h3 class="svc-t">Graphic Design</h3><p class="svc-d">Eye-catching visuals — posts, stories, banners, carousels, and brand kits that stand out in every feed.</p><div class="svc-tags"><span class="stg">Brand Identity</span><span class="stg">Post Design</span><span class="stg">Carousels</span><span class="stg">Stories</span></div></div>
+    <div class="svc-card tilt rv d4"><div class="svc-n">04</div><div class="svc-ico"><i class="fas fa-pen-nib"></i></div><h3 class="svc-t">Content Writing</h3><p class="svc-d">Professional copy for captions, blogs, scripts, medical articles, LinkedIn posts, course descriptions &amp; more.</p><div class="svc-tags"><span class="stg">Captions</span><span class="stg">Blog Articles</span><span class="stg">Scripts</span><span class="stg">Medical Copy</span></div></div>
+    <div class="svc-card tilt rv d5"><div class="svc-n">05</div><div class="svc-ico"><i class="fas fa-drafting-compass"></i></div><h3 class="svc-t">Custom Illustrations</h3><p class="svc-d">Hand-crafted digital illustrations for medical education, infographics, brand characters, and editorial content.</p><div class="svc-tags"><span class="stg">Medical Infographics</span><span class="stg">Characters</span><span class="stg">Icons</span><span class="stg">Editorial</span></div></div>
+    <div class="svc-card tilt rv d6"><div class="svc-n">06</div><div class="svc-ico"><i class="fab fa-amazon"></i></div><h3 class="svc-t">Amazon A+ Content</h3><p class="svc-d">Premium Amazon product listings with A+ modules, lifestyle imagery, comparison charts, and brand story pages.</p><div class="svc-tags"><span class="stg">A+ Modules</span><span class="stg">Lifestyle Images</span><span class="stg">Brand Store</span><span class="stg">EBC</span></div></div>
+    <div class="svc-card tilt rv d1"><div class="svc-n">07</div><div class="svc-ico"><i class="fas fa-image"></i></div><h3 class="svc-t">Thumbnails &amp; Packages</h3><p class="svc-d">High-CTR YouTube thumbnails, podcast covers, course packaging, and product package design that sells.</p><div class="svc-tags"><span class="stg">YouTube Thumbs</span><span class="stg">Course Covers</span><span class="stg">Package Design</span><span class="stg">Podcast Art</span></div></div>
+    <div class="svc-card tilt rv d2"><div class="svc-n">08</div><div class="svc-ico"><i class="fas fa-code"></i></div><h3 class="svc-t">Website Development</h3><p class="svc-d">Professional, fast-loading websites that convert visitors into patients or clients. SEO-ready, mobile-first.</p><div class="svc-tags"><span class="stg">Doctor Sites</span><span class="stg">Landing Pages</span><span class="stg">SEO</span><span class="stg">Booking</span></div></div>
+    <div class="svc-card tilt rv d3"><div class="svc-n">09</div><div class="svc-ico"><i class="fas fa-chart-bar"></i></div><h3 class="svc-t">Growth Strategy</h3><p class="svc-d">Data-driven strategies to grow following and reach. Hashtag research, competitor analysis, audience targeting.</p><div class="svc-tags"><span class="stg">Audit</span><span class="stg">Roadmap</span><span class="stg">Competitor Analysis</span><span class="stg">KPIs</span></div></div>
+  </div>
+</section>
+
+<!-- VIDEO SHOWCASE — Real Instagram Reels -->
+<section id="video-showcase">
+  <div class="vs-intro rv">
+    <div class="stag" style="justify-content:center;"><i class="fas fa-play-circle"></i>Real Reel Examples</div>
+    <h2 class="sh" style="text-align:center;">Videos We <span class="grad">Create for You</span></h2>
+  </div>
+  <!-- "We can create like this" line -->
+  <div class="vs-badge-line rv">
+    <div class="vs-badge">
+      <i class="fab fa-instagram"></i>
+      ✨ We can create reels just like these for your profile — <span>tap to watch on Instagram</span>
+    </div>
+  </div>
+  <div class="videos-grid">
+
+    <!-- Reel 1 -->
+    <div class="ig-embed-wrap rv d1">
+      <div class="ig-embed-label">
+        <i class="fab fa-instagram"></i>
+        <span>Medical Education Reel</span>
+        <span class="ig-cat">Health Tips</span>
+      </div>
+      <div class="ig-frame-wrap">
+        <a class="ig-open-btn" href="https://www.instagram.com/p/DU3j4T9j0wx/?hl=en" target="_blank" rel="noopener noreferrer">
+          <div class="ig-play-ring"><i class="fab fa-instagram" style="margin:0;"></i></div>
+          <div class="ig-open-title">Medical Awareness Reel<br>(@vcure.media style)</div>
+          <div class="ig-open-sub">Short-form educational content for doctors</div>
+          <div class="ig-open-link"><i class="fas fa-external-link-alt"></i>Watch on Instagram</div>
+        </a>
+      </div>
+      <div class="ig-stats">
+        <span class="ig-stat"><i class="fab fa-instagram"></i>View on Instagram</span>
+        <span class="ig-stat" style="margin-left:auto;"><i class="fas fa-play"></i>Reel Style</span>
+      </div>
+    </div>
+
+    <!-- Reel 2 -->
+    <div class="ig-embed-wrap rv d2">
+      <div class="ig-embed-label">
+        <i class="fab fa-instagram"></i>
+        <span>Neurology Educational Reel</span>
+        <span class="ig-cat">@theneuromd</span>
+      </div>
+      <div class="ig-frame-wrap">
+        <a class="ig-open-btn" href="https://www.instagram.com/theneuromd/reel/DT1RcqygmL8/?hl=en" target="_blank" rel="noopener noreferrer">
+          <div class="ig-play-ring"><i class="fab fa-instagram" style="margin:0;"></i></div>
+          <div class="ig-open-title">Neuro Doctor Reel<br>(Real Doctor Content)</div>
+          <div class="ig-open-sub">This is the style we create — expert medical reels</div>
+          <div class="ig-open-link"><i class="fas fa-external-link-alt"></i>Watch on Instagram</div>
+        </a>
+      </div>
+      <div class="ig-stats">
+        <span class="ig-stat"><i class="fab fa-instagram"></i>@theneuromd</span>
+        <span class="ig-stat" style="margin-left:auto;"><i class="fas fa-brain"></i>Neurology</span>
+      </div>
+    </div>
+
+    <!-- Reel 3 -->
+    <div class="ig-embed-wrap rv d3">
+      <div class="ig-embed-label">
+        <i class="fab fa-instagram"></i>
+        <span>Viral Doctor Reel Style</span>
+        <span class="ig-cat">@theneuromd</span>
+      </div>
+      <div class="ig-frame-wrap">
+        <a class="ig-open-btn" href="https://www.instagram.com/theneuromd/reel/DT1RcqygmL8/?hl=en" target="_blank" rel="noopener noreferrer">
+          <div class="ig-play-ring"><i class="fab fa-instagram" style="margin:0;"></i></div>
+          <div class="ig-open-title">Viral Medical Content<br>(High Engagement Format)</div>
+          <div class="ig-open-sub">Educational + viral hook formula that gets millions of views</div>
+          <div class="ig-open-link"><i class="fas fa-external-link-alt"></i>Watch on Instagram</div>
+        </a>
+      </div>
+      <div class="ig-stats">
+        <span class="ig-stat"><i class="fab fa-instagram"></i>@theneuromd</span>
+        <span class="ig-stat" style="margin-left:auto;"><i class="fas fa-fire"></i>Viral Format</span>
+      </div>
+    </div>
+
+  </div>
+  <p style="text-align:center;margin-top:28px;font-size:12.5px;color:var(--muted);" class="rv">
+    <i class="fas fa-info-circle" style="color:var(--cyan);margin-right:6px;"></i>
+    Want reels like these for your profile? <a href="https://calendly.com/tmd-vcure/30min" target="_blank" style="color:var(--cyan);font-weight:600;">Book a free call →</a>
+  </p>
+</section>
+
+<!-- ILLUSTRATIONS — Real theme images -->
+<section id="illustrations">
+  <div class="illus-intro rv">
+    <div class="stag" style="justify-content:center;"><i class="fas fa-drafting-compass"></i>Illustrations</div>
+    <h2 class="sh" style="text-align:center;">Custom <span class="grad">Illustrations</span></h2>
+    <p class="sp" style="text-align:center;margin:0 auto;">From coloring-book characters to medical diagrams and brand mascots — we illustrate your ideas with precision and creativity.</p>
+  </div>
+  <div class="illus-grid">
+    <div class="illus-card rv d1">
+      <div class="illus-img-wrap">
+        <img src="theme1.jpg" alt="Illustration Theme 1 — Elephant character coloring art" loading="lazy"/>
+        <div class="illus-img-overlay"></div>
+      </div>
+      <div class="illus-footer">
+        <div><div class="illus-name">Theme 1 — Character Art</div><div class="illus-sub">Cute elephant coloring illustration</div></div>
+        <span class="illus-tag">Coloring Book</span>
+      </div>
+    </div>
+    <div class="illus-card rv d2">
+      <div class="illus-img-wrap">
+        <img src="theme2.jpg" alt="Illustration Theme 2 — Dog character coloring art" loading="lazy"/>
+        <div class="illus-img-overlay"></div>
+      </div>
+      <div class="illus-footer">
+        <div><div class="illus-name">Theme 2 — Buddy Dog</div><div class="illus-sub">Playful puppy character illustration</div></div>
+        <span class="illus-tag">Character Design</span>
+      </div>
+    </div>
+    <div class="illus-card rv d3">
+      <div class="illus-img-wrap">
+        <img src="theme3.jpg" alt="Illustration Theme 3 — Monkey character coloring art" loading="lazy"/>
+        <div class="illus-img-overlay"></div>
+      </div>
+      <div class="illus-footer">
+        <div><div class="illus-name">Theme 3 — Jungle Monkey</div><div class="illus-sub">Cheerful monkey hanging illustration</div></div>
+        <span class="illus-tag">Children's Art</span>
+      </div>
+    </div>
+    <div class="illus-card rv d4">
+      <div class="illus-img-wrap">
+        <img src="theme4.jpg" alt="Illustration Theme 4 — Panda character coloring art" loading="lazy"/>
+        <div class="illus-img-overlay"></div>
+      </div>
+      <div class="illus-footer">
+        <div><div class="illus-name">Theme 4 — Happy Panda</div><div class="illus-sub">Adorable panda with bamboo</div></div>
+        <span class="illus-tag">Mascot Style</span>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:28px;font-size:13px;color:var(--muted);" class="rv">
+    <i class="fas fa-paint-brush" style="color:var(--cyan);margin-right:7px;"></i>
+    We create custom illustrations for any style — medical, editorial, mascots, coloring books, infographics, and more.
+    <a href="https://calendly.com/tmd-vcure/30min" target="_blank" style="color:var(--cyan);font-weight:600;"> Book a call to discuss →</a>
+  </p>
+</section>
+
+<!-- POSTER CATEGORIES (no samples, just categories) -->
+<section id="posters">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:10px;">
+      <div class="stag rv" style="justify-content:center;"><i class="fas fa-layer-group"></i>Posters &amp; Designs</div>
+      <h2 class="sh rv" style="text-align:center;">Poster <span class="grad">Categories</span></h2>
+      <p class="sp rv" style="text-align:center;margin:0 auto;">We design professional posters across all categories tailored to your brand, niche, and audience.</p>
+    </div>
+    <div class="poster-grid">
+      <div class="poster-cat rv d1 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-heartbeat"></i></div>
+        <div class="poster-cat-name">Medical Awareness</div>
+        <div class="poster-cat-desc">Health campaigns, disease awareness, clinic promotions</div>
+      </div>
+      <div class="poster-cat rv d2 tilt">
+        <div class="poster-cat-ico"><i class="fab fa-instagram"></i></div>
+        <div class="poster-cat-name">Social Media Posts</div>
+        <div class="poster-cat-desc">Feed posts, stories, carousels for all platforms</div>
+      </div>
+      <div class="poster-cat rv d3 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-calendar-alt"></i></div>
+        <div class="poster-cat-name">Events &amp; Webinars</div>
+        <div class="poster-cat-desc">Seminar announcements, online events, health talks</div>
+      </div>
+      <div class="poster-cat rv d4 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-graduation-cap"></i></div>
+        <div class="poster-cat-name">Educational</div>
+        <div class="poster-cat-desc">Tip sheets, infographic posters, fact cards</div>
+      </div>
+      <div class="poster-cat rv d5 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-tag"></i></div>
+        <div class="poster-cat-name">Promotional Offers</div>
+        <div class="poster-cat-desc">Sale banners, clinic offers, discount campaigns</div>
+      </div>
+      <div class="poster-cat rv d6 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-mosque"></i></div>
+        <div class="poster-cat-name">Festive &amp; Seasonal</div>
+        <div class="poster-cat-desc">Eid, holidays, national days, seasonal greetings</div>
+      </div>
+      <div class="poster-cat rv d1 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-briefcase"></i></div>
+        <div class="poster-cat-name">Corporate &amp; B2B</div>
+        <div class="poster-cat-desc">Company profiles, brochures, pitch decks</div>
+      </div>
+      <div class="poster-cat rv d2 tilt">
+        <div class="poster-cat-ico"><i class="fas fa-quote-left"></i></div>
+        <div class="poster-cat-name">Quote &amp; Motivation</div>
+        <div class="poster-cat-desc">Inspirational doctor quotes, personal brand content</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGO DESIGN -->
+<section id="logo-design">
+  <div class="logo-wrap">
+    <div class="rv-l">
+      <div class="stag"><i class="fas fa-layer-group"></i>Logo Design</div>
+      <h2 class="sh">Professional <span class="grad">Logo Design</span></h2>
+      <p class="sp" style="margin-bottom:26px;">Your logo is the cornerstone of your brand. We craft logos that communicate authority, trust, and professionalism — perfect for doctors, clinics, and professionals.</p>
+      <ul class="logo-feats">
+        <li class="logo-feat rv d1"><i class="fas fa-check-circle"></i><span>Wordmark Logos — Clean text-based logos with custom typography</span></li>
+        <li class="logo-feat rv d2"><i class="fas fa-check-circle"></i><span>Lettermark Logos — Monogram initials for minimal, modern branding</span></li>
+        <li class="logo-feat rv d3"><i class="fas fa-check-circle"></i><span>Emblem / Badge Logos — Traditional seals ideal for clinics &amp; hospitals</span></li>
+        <li class="logo-feat rv d4"><i class="fas fa-check-circle"></i><span>Mascot Logos — Custom character with brand personality</span></li>
+        <li class="logo-feat rv d5"><i class="fas fa-check-circle"></i><span>Combination Logos — Icon + text for versatile multi-platform use</span></li>
+        <li class="logo-feat rv d6"><i class="fas fa-check-circle"></i><span>Complete Brand Kit — Logo + colors + fonts + usage guidelines</span></li>
+      </ul>
+      <div class="logo-types" style="margin-top:22px;">
+        <span class="logo-type-tag">Doctor Logos</span>
+        <span class="logo-type-tag">Clinic Branding</span>
+        <span class="logo-type-tag">Personal Brand</span>
+        <span class="logo-type-tag">Course Brand</span>
+        <span class="logo-type-tag">Hospital</span>
+      </div>
+    </div>
+    <div class="logo-visual rv-r">
+      <div class="logo-showcase tilt">
+        <div style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;">Logo Style Samples</div>
+        <div class="logo-grid">
+          <div class="logo-sample logo-sample-1">DR. CARE</div>
+          <div class="logo-sample logo-sample-2">MEDICA</div>
+          <div class="logo-sample logo-sample-3">⚕ DR. A</div>
+          <div class="logo-sample logo-sample-4">Vita MD</div>
+          <div class="logo-sample logo-sample-5"><em>HealthFirst</em></div>
+          <div class="logo-sample logo-sample-6">NEURO</div>
+        </div>
+        <p style="font-size:11.5px;color:var(--muted);line-height:1.6;margin-top:14px;">Every logo is 100% original, delivered in all formats (SVG, PNG, PDF) with full ownership rights.</p>
+        <div class="logo-types" style="margin-top:14px;">
+          <span class="logo-type-tag">All file formats</span>
+          <span class="logo-type-tag">Full ownership</span>
+          <span class="logo-type-tag">Unlimited revisions</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMAZON A+ — Details only, no mock -->
+<section id="amazon">
+  <div class="amazon-wrap" style="max-width:1200px;margin:0 auto;">
+    <div class="rv-l">
+      <div class="stag"><i class="fab fa-amazon"></i>Amazon Services</div>
+      <h2 class="sh">Amazon <span class="grad">A+ Content</span></h2>
+      <p class="sp" style="margin-bottom:24px;">We transform your Amazon product pages into premium brand experiences that build trust, answer objections, and convert browsers into buyers.</p>
+      <ul class="amz-feats">
+        <li class="amz-feat rv d1"><i class="fas fa-star"></i><span>Higher conversion rates with professional visuals and compelling copy</span></li>
+        <li class="amz-feat rv d2"><i class="fas fa-star"></i><span>Reduced return rates by setting accurate product expectations</span></li>
+        <li class="amz-feat rv d3"><i class="fas fa-star"></i><span>Stronger brand recall with consistent visual storytelling</span></li>
+        <li class="amz-feat rv d4"><i class="fas fa-star"></i><span>SEO-optimized content integrated directly into your A+ modules</span></li>
+        <li class="amz-feat rv d5"><i class="fas fa-star"></i><span>Available for all Amazon marketplaces including .pk, .com, .ae</span></li>
+      </ul>
+    </div>
+    <div class="amazon-visual rv-r">
+      <div class="amz-card tilt">
+        <div class="amz-badge"><i class="fab fa-amazon"></i>A+ Content Services</div>
+        <div class="amz-details">
+          <div class="amz-detail-item">
+            <div class="amz-di-header"><div class="amz-di-ico"><i class="fas fa-th-large"></i></div><div class="amz-di-title">A+ Module Design</div></div>
+            <div class="amz-di-desc">Enhanced brand content with rich lifestyle visuals, feature callouts, and persuasive copy modules.</div>
+          </div>
+          <div class="amz-detail-item">
+            <div class="amz-di-header"><div class="amz-di-ico"><i class="fas fa-camera"></i></div><div class="amz-di-title">Lifestyle Product Photography</div></div>
+            <div class="amz-di-desc">Studio-quality product images in real-life settings that showcase benefits and build desire.</div>
+          </div>
+          <div class="amz-detail-item">
+            <div class="amz-di-header"><div class="amz-di-ico"><i class="fas fa-table"></i></div><div class="amz-di-title">Comparison Charts</div></div>
+            <div class="amz-di-desc">Side-by-side comparison tables that highlight your product's advantages over competitors.</div>
+          </div>
+          <div class="amz-detail-item">
+            <div class="amz-di-header"><div class="amz-di-ico"><i class="fas fa-store"></i></div><div class="amz-di-title">Brand Store &amp; EBC</div></div>
+            <div class="amz-di-desc">Full Amazon storefront design with Enhanced Brand Content for a cohesive shopping experience.</div>
+          </div>
+          <div class="amz-detail-item">
+            <div class="amz-di-header"><div class="amz-di-ico"><i class="fas fa-box-open"></i></div><div class="amz-di-title">Package Design</div></div>
+            <div class="amz-di-desc">Product packaging design for all categories — beauty, health, food, supplements, electronics.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THUMBNAILS (canvas-generated) -->
+<section id="thumbnails">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;">
+      <div class="stag rv" style="justify-content:center;"><i class="fas fa-image"></i>Thumbnails &amp; Packages</div>
+      <h2 class="sh rv" style="text-align:center;"><span class="grad">High-CTR</span> Thumbnails &amp; Packages</h2>
+      <p class="sp rv" style="text-align:center;margin:0 auto;">Thumbnails, course covers, product packages, and podcast art engineered to get clicks.</p>
+    </div>
+    <div class="thumb-grid">
+      <div class="thumb-item rv d1"><div class="thumb-canvas" id="th1"></div><div class="thumb-overlay">YouTube</div></div>
+      <div class="thumb-item rv d2"><div class="thumb-canvas" id="th2"></div><div class="thumb-overlay">Podcast</div></div>
+      <div class="thumb-item rv d3"><div class="thumb-canvas" id="th3"></div><div class="thumb-overlay">Course</div></div>
+      <div class="thumb-item rv d4"><div class="thumb-canvas" id="th4"></div><div class="thumb-overlay">Package</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;">
+      <div class="stag rv" style="justify-content:center;"><i class="fas fa-map-signs"></i>How It Works</div>
+      <h2 class="sh rv" style="text-align:center;">Simple. <span class="grad">Seamless.</span> Effective.</h2>
+      <p class="sp rv" style="margin:0 auto;text-align:center;">From onboarding to viral in 5 steps.</p>
+    </div>
+    <div class="proc-wrap">
+      <div class="proc-vl"></div>
+      <div class="proc-steps">
+        <div class="proc-step rv"><div class="proc-num">01</div><div class="proc-c"><div class="proc-c-hd"><h3>Discovery Call</h3><div class="proc-ico2"><i class="fas fa-headset"></i></div></div><p>Free 30-min call to understand your goals, target audience, brand voice, and success metrics.</p></div></div>
+        <div class="proc-step rv d1"><div class="proc-num">02</div><div class="proc-c"><div class="proc-c-hd"><h3>Custom Strategy</h3><div class="proc-ico2"><i class="fas fa-clipboard-list"></i></div></div><p>Personalized content strategy, aesthetic guidelines, and a 30-day content calendar built for your niche.</p></div></div>
+        <div class="proc-step rv d2"><div class="proc-num">03</div><div class="proc-c"><div class="proc-c-hd"><h3>Content Creation</h3><div class="proc-ico2"><i class="fas fa-magic"></i></div></div><p>We create all posts, reels, graphics, illustrations, copy, and written content. You review, approve — we publish.</p></div></div>
+        <div class="proc-step rv d3"><div class="proc-num">04</div><div class="proc-c"><div class="proc-c-hd"><h3>Launch &amp; Grow</h3><div class="proc-ico2"><i class="fas fa-rocket"></i></div></div><p>Go live, monitor performance, engage with your audience, and continuously optimize for maximum reach.</p></div></div>
+        <div class="proc-step rv d4"><div class="proc-num">05</div><div class="proc-c"><div class="proc-c-hd"><h3>Monthly Reporting</h3><div class="proc-ico2"><i class="fas fa-chart-line"></i></div></div><p>Clear, transparent reports showing your growth metrics, top-performing content, and actionable insights.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div style="text-align:center;">
+      <div class="stag rv" style="justify-content:center;"><i class="fas fa-tags"></i>Monthly Plans</div>
+      <h2 class="sh rv" style="text-align:center;">Choose Your <span class="grad">Plan</span></h2>
+      <p class="sp rv" style="margin:0 auto;text-align:center;">Transparent monthly retainers. Scale up or down anytime. No hidden fees.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card rv d1 tilt">
+        <div class="pt-type"><i class="fas fa-seedling"></i>Starter</div>
+        <div class="pt-range">Starter Plan<sub>/month</sub></div>
+        <p class="pt-note">Build a solid digital foundation. Perfect for professionals just starting.</p>
+        <ul class="pt-feats">
+          <li><i class="fas fa-check-circle"></i>12 Posts/Month</li>
+          <li><i class="fas fa-check-circle"></i>4 Reels/Month</li>
+          <li><i class="fas fa-check-circle"></i>Graphic Design Included</li>
+          <li><i class="fas fa-check-circle"></i>Content Writing Included</li>
+          <li><i class="fas fa-check-circle"></i>Monthly Strategy Call</li>
+          <li><i class="fas fa-check-circle"></i>Analytics Report</li>
+        </ul>
+        <button class="pt-btn pt-btn-line" onclick="window.open('https://calendly.com/tmd-vcure/30min','_blank')"><i class="fas fa-comments" style="margin-right:5px;"></i>Get Started</button>
+      </div>
+      <div class="price-card featured rv d2 tilt">
+        <div class="price-badge">Most Popular</div>
+        <div class="pt-type"><i class="fas fa-bolt"></i>Growth</div>
+        <div class="pt-range">Growth Plan<sub>/month</sub></div>
+        <p class="pt-note">Full social media domination. Most popular among busy doctors and educators.</p>
+        <ul class="pt-feats">
+          <li><i class="fas fa-check-circle"></i>20 Posts/Month</li>
+          <li><i class="fas fa-check-circle"></i>8 Reels/Month</li>
+          <li><i class="fas fa-check-circle"></i>Premium Graphic Design</li>
+          <li><i class="fas fa-check-circle"></i>Full Content Writing</li>
+          <li><i class="fas fa-check-circle"></i>Bi-Weekly Strategy Calls</li>
+          <li><i class="fas fa-check-circle"></i>Community Management</li>
+          <li><i class="fas fa-check-circle"></i>WhatsApp Support 24/7</li>
+        </ul>
+        <button class="pt-btn pt-btn-fill" onclick="window.open('https://calendly.com/tmd-vcure/30min','_blank')"><i class="fas fa-calendar-check" style="margin-right:5px;"></i>Book Free Call</button>
+      </div>
+      <div class="price-card rv d3 tilt">
+        <div class="pt-type"><i class="fas fa-crown"></i>Elite</div>
+        <div class="pt-range">Elite Plan<sub>/month</sub></div>
+        <p class="pt-note">Complete brand domination. For professionals serious about being number one.</p>
+        <ul class="pt-feats">
+          <li><i class="fas fa-check-circle"></i>Unlimited Posts</li>
+          <li><i class="fas fa-check-circle"></i>15+ Reels/Month</li>
+          <li><i class="fas fa-check-circle"></i>Illustrations &amp; Amazon A+</li>
+          <li><i class="fas fa-check-circle"></i>Website Maintenance</li>
+          <li><i class="fas fa-check-circle"></i>Paid Ads Management</li>
+          <li><i class="fas fa-check-circle"></i>Dedicated Account Manager</li>
+        </ul>
+        <button class="pt-btn pt-btn-line" onclick="window.open('https://calendly.com/tmd-vcure/30min','_blank')"><i class="fas fa-comments" style="margin-right:5px;"></i>Get Started</button>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:22px;font-size:11.5px;color:var(--muted);">
+      <i class="fas fa-info-circle" style="color:var(--cyan);margin-right:5px;"></i>Exact pricing discussed on your free discovery call. Project-based work also available.
+    </p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div style="max-width:1200px;margin:0 auto;text-align:center;">
+    <div class="stag rv" style="justify-content:center;"><i class="fas fa-star"></i>Client Reviews</div>
+    <h2 class="sh rv">What Our <span class="grad">Clients Say</span></h2>
+  </div>
+  <div class="rev-wrap">
+    <div class="rev-track">
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">Vcure transformed my online presence. Patient inquiries doubled in two months. As a busy cardiologist I never touch social media — they handle everything flawlessly.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#00a8cc,#00d4ff);">DR</div><div><div class="rev-name">Dr. Raza Hassan</div><div class="rev-role">Cardiologist, Lahore</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">The reels they produce are stunning. I went from 500 to 8,000 followers in 3 months. My clinic is fully booked — best investment I've ever made for my practice.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#00c9a0,#00ffcc);">SA</div><div><div class="rev-name">Dr. Sara Aslam</div><div class="rev-role">Dermatologist, Karachi</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">As a teacher, I wanted to reach more students. Vcure built a beautiful website and manages my Instagram. Course enrollment went up 400%. Simply brilliant!</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#f0a500,#ffd166);">AM</div><div><div class="rev-name">Ahmad Malik</div><div class="rev-role">Educator &amp; Course Creator</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">The graphic designs are world-class. My brand looks as professional as my services. Team understands medical branding perfectly — always on point.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#4f7fff,#2756e8);">FK</div><div><div class="rev-name">Dr. Farhan Khan</div><div class="rev-role">Orthopedic Surgeon</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">Available on WhatsApp, responds instantly, always delivers ahead of schedule. My Instagram grew with real engaged followers who actually book appointments.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#00b4d8,#0077b6);">NB</div><div><div class="rev-name">Dr. Nadia Bashir</div><div class="rev-role">Nutritionist &amp; Author</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">Vcure redesigned my entire website — modern, fast, and professional. Patients frequently compliment it. The booking integration works perfectly. 10/10!</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#48cae4,#00b4d8);">MQ</div><div><div class="rev-name">Dr. Mohsin Qureshi</div><div class="rev-role">General Physician, Islamabad</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <!-- duplicates for loop -->
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">Vcure transformed my online presence. Patient inquiries doubled in two months. As a busy cardiologist I never touch social media — they handle everything flawlessly.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#00a8cc,#00d4ff);">DR</div><div><div class="rev-name">Dr. Raza Hassan</div><div class="rev-role">Cardiologist, Lahore</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">The reels they produce are stunning. I went from 500 to 8,000 followers in 3 months. My clinic is fully booked — best investment I've ever made for my practice.</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#00c9a0,#00ffcc);">SA</div><div><div class="rev-name">Dr. Sara Aslam</div><div class="rev-role">Dermatologist, Karachi</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+      <div class="rev-card"><div class="rev-q">"</div><p class="rev-t">As a teacher, I wanted to reach more students. Vcure built a beautiful website and manages my Instagram. Course enrollment went up 400%. Simply brilliant!</p><div class="rev-auth"><div class="rev-av" style="background:linear-gradient(135deg,#f0a500,#ffd166);">AM</div><div><div class="rev-name">Ahmad Malik</div><div class="rev-role">Educator &amp; Course Creator</div><div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-in">
+    <div class="stag rv" style="justify-content:center;"><i class="fas fa-bolt"></i>Get Started Today</div>
+    <h2 class="cta-h rv">READY TO GO<br><span class="grad">VIRAL?</span></h2>
+    <p class="cta-sub rv">Book a free 30-minute call. No commitment, no pressure — just a genuine conversation about how we help you dominate your niche.</p>
+    <div class="cta-btns rv">
+      <a href="https://calendly.com/tmd-vcure/30min" target="_blank" class="cta-main magnetic"><i class="fas fa-calendar-check"></i><span>Book Free 30-Min Call</span></a>
+      <a href="https://www.instagram.com/vcure.media" target="_blank" class="btn-g magnetic"><i class="fab fa-instagram"></i>Follow @vcure.media</a>
+    </div>
+    <p style="margin-top:18px;font-size:11.5px;color:var(--muted);"><i class="fas fa-shield-alt" style="color:var(--cyan);margin-right:5px;"></i>No spam. No pressure. 100% free consultation.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <a href="#hero" class="foot-logo">
+        <div class="flm"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="url(#fg1)"/><ellipse cx="24" cy="36" rx="14" ry="7" fill="url(#fg2)" opacity=".75"/><path d="M10 14L18.5 34L24 22L29.5 34L38 14" stroke="white" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><defs><radialGradient id="fg1" cx="40%" cy="32%" r="60%"><stop offset="0%" stop-color="#1e1e40"/><stop offset="45%" stop-color="#09101f"/><stop offset="100%" stop-color="#1e0038"/></radialGradient><radialGradient id="fg2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#cc0048" stop-opacity=".75"/><stop offset="100%" stop-color="#cc0048" stop-opacity="0"/></radialGradient></defs></svg></div>
+        <span class="foot-logo-name"><span>V</span>CURE MEDIA</span>
+      </a>
+      <p class="foot-tag">Helping busy doctors, teachers, and professionals build elite online presence. Posts · Reels · Illustrations · Amazon · Websites · Content Writing.</p>
+      <div class="foot-soc">
+        <a href="https://www.instagram.com/vcure.media" target="_blank" class="socb"><i class="fab fa-instagram"></i></a>
+        <a href="https://vcure.media" target="_blank" class="socb"><i class="fas fa-globe"></i></a>
+        <a href="https://calendly.com/tmd-vcure/30min" target="_blank" class="socb"><i class="fas fa-calendar"></i></a>
+        <a href="#" class="socb"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Services</h4>
+      <ul class="foot-links">
+        <li><a href="#services"><i class="fas fa-chevron-right"></i>Social Media Mgmt</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-right"></i>Reels &amp; Editing</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-right"></i>Graphic Design</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-right"></i>Content Writing</a></li>
+        <li><a href="#illustrations"><i class="fas fa-chevron-right"></i>Illustrations</a></li>
+        <li><a href="#amazon"><i class="fas fa-chevron-right"></i>Amazon A+ Content</a></li>
+        <li><a href="#thumbnails"><i class="fas fa-chevron-right"></i>Thumbnails</a></li>
+        <li><a href="#logo-design"><i class="fas fa-chevron-right"></i>Logo Design</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Company</h4>
+      <ul class="foot-links">
+        <li><a href="#doctors"><i class="fas fa-chevron-right"></i>For Doctors</a></li>
+        <li><a href="#video-showcase"><i class="fas fa-chevron-right"></i>Video Style</a></li>
+        <li><a href="#posters"><i class="fas fa-chevron-right"></i>Poster Categories</a></li>
+        <li><a href="#process"><i class="fas fa-chevron-right"></i>How We Work</a></li>
+        <li><a href="#pricing"><i class="fas fa-chevron-right"></i>Pricing</a></li>
+        <li><a href="#reviews"><i class="fas fa-chevron-right"></i>Reviews</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Contact</h4>
+      <ul class="foot-links">
+        <li><a href="https://calendly.com/tmd-vcure/30min" target="_blank"><i class="fas fa-chevron-right"></i>Book a Free Call</a></li>
+        <li><a href="https://vcure.media" target="_blank"><i class="fas fa-chevron-right"></i>vcure.media</a></li>
+        <li><a href="https://www.instagram.com/vcure.media" target="_blank"><i class="fas fa-chevron-right"></i>@vcure.media</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bot">
+    <span class="foot-copy">© 2025 Vcure Media. All rights reserved.</span>
+    <span class="foot-love">Crafted for professionals who deserve better <span>✦</span></span>
+  </div>
+</footer>
+
+<!-- CHATBOT -->
+<button class="chat-fab" id="chatFab" aria-label="Open chat"><i class="fas fa-comment-dots" id="fabIco"></i></button>
+<div class="chat-win" id="chatWin">
+  <div class="chat-hd"><div class="chat-hd-av"><i class="fas fa-robot"></i></div><div><div class="chat-hd-nm">Vcure Assistant</div><div class="chat-hd-st"><span class="st-dot"></span>Online — Replies instantly</div></div></div>
+  <div class="chat-msgs" id="chatMsgs"><div class="cm bot"><div class="cm-av bot-av"><i class="fas fa-robot" style="font-size:9px;"></i></div><div class="cm-b">👋 Hi! I'm Vcure's AI assistant. Ask about our services, pricing, illustrations, Amazon A+, content writing or anything else!</div></div></div>
+  <div class="chat-qr" id="chatQR">
+    <button class="qr" onclick="sendQ('What services do you offer?')">Services</button>
+    <button class="qr" onclick="sendQ('Do you provide content writing?')">Content Writing</button>
+    <button class="qr" onclick="sendQ('Tell me about your illustration styles')">Illustrations</button>
+    <button class="qr" onclick="sendQ('What are your monthly plans?')">Pricing</button>
+  </div>
+  <div class="chat-ir"><input class="chat-i" id="chatInp" placeholder="Ask anything…" autocomplete="off"/><button class="chat-s" id="chatSnd"><i class="fas fa-paper-plane"></i></button></div>
+</div>
+
+<script>
+// CURSOR
+const cur=document.getElementById('cur'),trail=document.getElementById('cur-trail'),aura=document.getElementById('cur-aura');
+let mx=0,my=0,tx=0,ty=0,ax=0,ay=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+(function loop(){tx+=(mx-tx)*.1;ty+=(my-ty)*.1;ax+=(mx-ax)*.055;ay+=(my-ay)*.055;trail.style.left=tx+'px';trail.style.top=ty+'px';aura.style.left=ax+'px';aura.style.top=ay+'px';requestAnimationFrame(loop);})();
+document.querySelectorAll('a,button,.svc-card,.rev-card,.pain-item,.price-card,.doc-card,.dm,.proc-c,.ig-embed-wrap,.illus-card,.poster-cat,.logo-sample,.amz-detail-item,.thumb-item').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='16px';cur.style.height='16px';cur.style.background='var(--teal)';trail.style.width='58px';trail.style.height='58px';trail.style.borderColor='rgba(0,255,204,0.45)';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';cur.style.background='var(--cyan)';trail.style.width='38px';trail.style.height='38px';trail.style.borderColor='rgba(0,212,255,0.4)';});
+});
+document.addEventListener('click',()=>{cur.style.transform='translate(-50%,-50%) scale(2.2)';setTimeout(()=>{cur.style.transform='translate(-50%,-50%) scale(1)';},200);});
+
+// SCROLL PROGRESS
+window.addEventListener('scroll',()=>{
+  const s=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  document.getElementById('prog-bar').style.width=(s/h*100)+'%';
+  document.getElementById('mainNav').classList.toggle('scrolled',s>50);
+});
+
+// PARTICLES
+const ptC=document.getElementById('pts');
+for(let i=0;i<55;i++){const p=document.createElement('div');p.className='pt';p.style.cssText=`left:${Math.random()*100}%;animation-duration:${Math.random()*13+8}s;animation-delay:${Math.random()*13}s;width:${Math.random()*3+1}px;height:${Math.random()*3+1}px;background:${Math.random()>.5?'var(--cyan)':'var(--teal)'};`;ptC.appendChild(p);}
+
+// NAV
+document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobNav').classList.add('open'));
+document.getElementById('mobClose').addEventListener('click',()=>document.getElementById('mobNav').classList.remove('open'));
+document.querySelectorAll('.mob-nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobNav').classList.remove('open')));
+
+// REVEAL
+const ro=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in');});},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>ro.observe(el));
+
+// COUNT UP
+const co=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting&&!x.target.dataset.counted){x.target.dataset.counted=1;const tgt=+x.target.dataset.target,sfx=x.target.dataset.suffix||'',dur=1800,step=16,inc=tgt/(dur/step);let c=0;const t=setInterval(()=>{c=Math.min(c+inc,tgt);x.target.textContent=Math.floor(c)+sfx;if(c>=tgt)clearInterval(t);},step);}});},{threshold:.5});
+document.querySelectorAll('.ctr-n[data-target]').forEach(el=>co.observe(el));
+
+// 3D TILT
+document.querySelectorAll('.tilt').forEach(card=>{
+  card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(1000px) rotateX(${-y*7}deg) rotateY(${x*7}deg) translateZ(7px)`;});
+  card.addEventListener('mouseleave',()=>{card.style.transform='perspective(1000px) rotateX(0) rotateY(0) translateZ(0)';});
+});
+
+// MAGNETIC
+document.querySelectorAll('.magnetic').forEach(btn=>{
+  btn.addEventListener('mousemove',e=>{const r=btn.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)*.32,y=(e.clientY-r.top-r.height/2)*.32;btn.style.transform=`translate(${x}px,${y}px)`;});
+  btn.addEventListener('mouseleave',()=>{btn.style.transform='';});
+});
+
+// THUMBNAIL CANVAS
+function drawThumbnail(canvasId,type){
+  const el=document.getElementById(canvasId);if(!el)return;
+  const canvas=document.createElement('canvas');canvas.style.width='100%';canvas.style.height='100%';canvas.width=400;canvas.height=225;el.appendChild(canvas);
+  const ctx=canvas.getContext('2d'),w=400,h=225;
+  const P=[{bg:['#0a1628','#0d2040'],a:'#00d4ff',b:'#00ffcc'},{bg:['#140820','#1a0428'],a:'#a855f7',b:'#ec4899'},{bg:['#0a1a0a','#0d2010'],a:'#22c55e',b:'#00ffcc'},{bg:['#1a0d00','#281808'],a:'#f59e0b',b:'#ffd166'}];
+  const p=P[type%4];const bg=ctx.createLinearGradient(0,0,w,h);bg.addColorStop(0,p.bg[0]);bg.addColorStop(1,p.bg[1]);ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle=`${p.a}08`;ctx.lineWidth=1;for(let x=0;x<w;x+=20){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke();}
+  if(type===0){
+    const gr=ctx.createRadialGradient(w*.3,h*.5,0,w*.3,h*.5,h*.6);gr.addColorStop(0,`${p.a}25`);gr.addColorStop(1,'transparent');ctx.fillStyle=gr;ctx.fillRect(0,0,w,h);
+    ctx.fillStyle=`${p.a}40`;ctx.beginPath();ctx.arc(w*.15,h*.28,h*.18,0,Math.PI*2);ctx.fill();ctx.fillRect(w*.07,h*.48,w*.16,h*.45);
+    const tG=ctx.createLinearGradient(w*.3,0,w*.95,0);tG.addColorStop(0,p.a);tG.addColorStop(1,p.b);ctx.fillStyle=tG;
+    ctx.font=`bold ${h*.14}px Bebas Neue,sans-serif`;ctx.textAlign='left';ctx.fillText('DOCTORS',w*.3,h*.3);
+    ctx.fillStyle='rgba(255,255,255,0.85)';ctx.font=`bold ${h*.1}px Bebas Neue,sans-serif`;ctx.fillText("DON'T WANT",w*.3,h*.46);
+    ctx.fillStyle=p.b;ctx.fillText('YOU TO KNOW',w*.3,h*.6);ctx.font=`${h*.12}px Arial`;ctx.textAlign='right';ctx.fillText('🤫',w*.95,h*.38);
+    ctx.fillStyle=`${p.a}20`;ctx.fillRect(0,h*.78,w,h*.22);ctx.fillStyle=p.a;ctx.font='bold 9px Bebas Neue,sans-serif';ctx.textAlign='left';ctx.fillText('VCURE MEDIA PRODUCTION',w*.02,h*.9);
+  }else if(type===1){
+    ctx.beginPath();ctx.arc(w*.3,h*.5,h*.38,0,Math.PI*2);ctx.strokeStyle=`${p.a}30`;ctx.lineWidth=1;ctx.stroke();ctx.beginPath();ctx.arc(w*.3,h*.5,h*.28,0,Math.PI*2);ctx.fillStyle=`${p.a}15`;ctx.fill();ctx.stroke();
+    ctx.font=`${h*.22}px Arial`;ctx.textAlign='center';ctx.fillText('🎙',w*.3,h*.58);
+    for(let i=1;i<=4;i++){ctx.beginPath();ctx.arc(w*.3,h*.5,h*(.35+i*.06),Math.PI*.7,Math.PI*1.3);ctx.strokeStyle=`${p.a}${Math.max(10,30-i*8).toString(16).padStart(2,'0')}`;ctx.lineWidth=1.5;ctx.stroke();}
+    ctx.fillStyle=p.a;ctx.font=`bold ${h*.09}px Bebas Neue,sans-serif`;ctx.textAlign='left';ctx.fillText('THE DOCTOR',w*.52,h*.3);ctx.fillStyle='rgba(255,255,255,0.7)';ctx.font=`bold ${h*.07}px Bebas Neue,sans-serif`;ctx.fillText('SPEAKS',w*.52,h*.44);ctx.fillStyle=p.b;ctx.font=`${h*.055}px Bebas Neue,sans-serif`;ctx.fillText('PODCAST SERIES',w*.52,h*.56);
+  }else if(type===2){
+    const gr2=ctx.createLinearGradient(0,0,w,h);gr2.addColorStop(0,`${p.a}20`);gr2.addColorStop(1,`${p.b}10`);ctx.fillStyle=gr2;ctx.fillRect(0,0,w,h);
+    ctx.strokeStyle=p.a;ctx.lineWidth=2;ctx.strokeRect(8,8,w-16,h-16);ctx.strokeStyle=`${p.a}40`;ctx.lineWidth=1;ctx.strokeRect(14,14,w-28,h-28);
+    ['✦','✦','✦','✦'].forEach((s,i)=>{ctx.fillStyle=p.a;ctx.font='12px Arial';ctx.textAlign='center';ctx.fillText(s,[w*.05,w*.95,w*.05,w*.95][i],[h*.1,h*.1,h*.9,h*.9][i]);});
+    ctx.font=`${h*.06}px Outfit,sans-serif`;ctx.textAlign='center';ctx.fillStyle=`${p.a}80`;ctx.fillText('MEDICAL EDUCATION',w*.5,h*.22);
+    const cG=ctx.createLinearGradient(w*.1,0,w*.9,0);cG.addColorStop(0,p.a);cG.addColorStop(1,p.b);ctx.fillStyle=cG;ctx.font=`bold ${h*.16}px Bebas Neue,sans-serif`;ctx.textAlign='center';ctx.fillText('MASTER CLASS',w*.5,h*.52);
+    ctx.fillStyle='rgba(255,255,255,0.6)';ctx.font=`${h*.06}px Outfit,sans-serif`;ctx.fillText('Complete Guide to Patient Care',w*.5,h*.68);
+    ctx.fillStyle=`${p.a}60`;ctx.fillRect(w*.3,h*.76,w*.4,1);ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font=`${h*.05}px Outfit,sans-serif`;ctx.fillText('By Dr. Expert  •  12 Modules',w*.5,h*.86);
+  }else{
+    const gr3=ctx.createLinearGradient(0,0,w,h);gr3.addColorStop(0,P[3].bg[0]);gr3.addColorStop(.5,P[3].bg[1]);gr3.addColorStop(1,P[3].bg[0]);ctx.fillStyle=gr3;ctx.fillRect(0,0,w,h);
+    ctx.fillStyle='rgba(255,209,102,0.08)';ctx.fillRect(w*.3,h*.15,w*.35,h*.65);ctx.strokeStyle=p.a;ctx.lineWidth=1.5;ctx.strokeRect(w*.3,h*.15,w*.35,h*.65);
+    ctx.beginPath();ctx.moveTo(w*.3,h*.15);ctx.lineTo(w*.42,h*.06);ctx.lineTo(w*.77,h*.06);ctx.lineTo(w*.65,h*.15);ctx.closePath();ctx.fillStyle='rgba(255,209,102,0.15)';ctx.fill();ctx.strokeStyle=p.a;ctx.lineWidth=1.5;ctx.stroke();
+    ctx.beginPath();ctx.moveTo(w*.65,h*.15);ctx.lineTo(w*.77,h*.06);ctx.lineTo(w*.77,h*.71);ctx.lineTo(w*.65,h*.8);ctx.closePath();ctx.fillStyle='rgba(255,209,102,0.06)';ctx.fill();ctx.strokeStyle=`${p.a}60`;ctx.stroke();
+    const bG=ctx.createLinearGradient(w*.32,0,w*.63,0);bG.addColorStop(0,p.a);bG.addColorStop(1,p.b);ctx.fillStyle=bG;ctx.font=`bold ${h*.1}px Bebas Neue,sans-serif`;ctx.textAlign='center';ctx.fillText('VCURE',w*.475,h*.5);ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font=`${h*.045}px Outfit,sans-serif`;ctx.fillText('PRODUCT',w*.475,h*.63);
+    ctx.fillStyle=p.a;ctx.font=`bold ${h*.08}px Bebas Neue,sans-serif`;ctx.textAlign='left';ctx.fillText('PACKAGE',w*.02,h*.35);ctx.fillStyle='rgba(255,255,255,0.5)';ctx.font=`${h*.05}px Outfit,sans-serif`;ctx.fillText('DESIGN',w*.02,h*.46);ctx.fillText('SERVICES',w*.02,h*.55);
+  }
+}
+[0,1,2,3].forEach(i=>drawThumbnail(`th${i+1}`,i));
+
+// CHATBOT
+const SYS=`You are a friendly AI assistant for Vcure Media — an elite social media agency. Keep responses concise (2-4 sentences), helpful and warm.
+Key facts:
+- Services: Social Media Management, Reels/Video Editing, Graphic Design, Content Writing, Custom Illustrations, Amazon A+ Content, Thumbnails & Package Design, Logo Design, Website Development, Growth Strategy
+- Content Writing: Captions, blogs, medical scripts, course descriptions, LinkedIn posts — all provided
+- Illustrations: Coloring book characters, medical infographics, mascots, editorial art (themes shown: elephant, dog, monkey, panda)
+- Posters: Medical awareness, social media, events, educational, promotional, festive, corporate, quote categories
+- Specializes in: Busy Doctors, Medical Professionals, Teachers, Professionals
+- Monthly Plans: Starter, Growth, Elite. Exact prices on free discovery call.
+- Contact: calendly.com/tmd-vcure/30min | vcure.media | @vcure.media
+- Stats: 78+ clients, 3x avg growth, save 10h+/week
+Always end with a CTA to book the free call when relevant.`;
+
+const fab=document.getElementById('chatFab'),win=document.getElementById('chatWin'),msgs=document.getElementById('chatMsgs'),inp=document.getElementById('chatInp'),snd=document.getElementById('chatSnd'),ico=document.getElementById('fabIco');
+let isOpen=false,hist=[];
+fab.addEventListener('click',()=>{
+  isOpen=!isOpen;
+  if(isOpen){win.style.display='flex';requestAnimationFrame(()=>win.classList.add('show'));ico.className='fas fa-times';inp.focus();}
+  else{win.classList.remove('show');ico.className='fas fa-comment-dots';setTimeout(()=>{if(!isOpen)win.style.display='none';},350);}
+});
+function addM(txt,r){const d=document.createElement('div');d.className='cm '+r;const av=document.createElement('div');av.className='cm-av '+(r==='user'?'usr-av':'bot-av');av.innerHTML=r==='user'?'<i class="fas fa-user" style="font-size:9px;"></i>':'<i class="fas fa-robot" style="font-size:9px;"></i>';const b=document.createElement('div');b.className='cm-b';b.textContent=txt;d.appendChild(av);d.appendChild(b);msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+function showTy(){const d=document.createElement('div');d.className='cm bot';d.id='tyM';d.innerHTML=`<div class="cm-av bot-av"><i class="fas fa-robot" style="font-size:9px;"></i></div><div class="cm-b"><div class="typing2"><div class="td"></div><div class="td"></div><div class="td"></div></div></div>`;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+function rmTy(){const t=document.getElementById('tyM');if(t)t.remove();}
+async function sendM(txt){
+  if(!txt.trim())return;
+  document.getElementById('chatQR').style.display='none';
+  addM(txt,'user');inp.value='';hist.push({role:'user',content:txt});showTy();
+  try{
+    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:300,system:SYS,messages:hist})});
+    const d=await r.json();rmTy();
+    const rep=d.content&&d.content[0]?d.content[0].text:'Please book a free call at calendly.com/tmd-vcure/30min — our team will answer everything!';
+    hist.push({role:'assistant',content:rep});addM(rep,'bot');
+  }catch(e){rmTy();addM("Having trouble connecting. Reach us @vcure.media or book: calendly.com/tmd-vcure/30min",'bot');}
+}
+snd.addEventListener('click',()=>sendM(inp.value));
+inp.addEventListener('keydown',e=>{if(e.key==='Enter')sendM(inp.value);});
+window.sendQ=t=>{inp.value=t;sendM(t);};
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Vcure Media","description":"Elite social media agency helping busy doctors and professionals build powerful online presence","url":"https://vcure.media","sameAs":["https://www.instagram.com/vcure.media"],"serviceType":["Social Media Management","Graphic Design","Content Writing","Illustrations","Amazon A+ Content","Logo Design","Website Development"],"areaServed":"Worldwide","contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://calendly.com/tmd-vcure/30min"}}
+</script>
+</body>
+</html>
